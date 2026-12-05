@@ -1,1142 +1,2517 @@
 <!DOCTYPE html>
-<html lang="hy">
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Lumière — Պրեմիում Էսթետիկ Խնամքի Կենտրոն</title>
-<meta name="description" content="Lumière Aesthetic & Care Center - Բացահայտեք Ձեր բնական գեղեցկությունը պրեմիում դասի էսթետիկ խնամքի և նորարարական տեխնոլոգիաների միջոցով:">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --white:#ffffff;
-  --bg:#faf8f4;
-  --rose-50:#f8f4ec;
-  --rose-100:#f0e8d8;
-  --rose-200:#e3d3b7;
-  --rose-300:#d2b98c;
-  --rose-400:#c0a066;
-  --rose-500:#ab8a52;
-  --rose-600:#96753f;
-  --rose-700:#7a5e33;
-  --rose-800:#5f4927;
-  --purple-50:#f5f4f1;
-  --purple-100:#eae8e3;
-  --purple-200:#d6d2ca;
-  --purple-300:#b5afa4;
-  --purple-400:#8e877a;
-  --purple-500:#6e675b;
-  --purple-600:#555046;
-  --purple-700:#3e3a32;
-  --purple-800:#2a2620;
-  --purple-900:#181511;
-  --text:#221e19;
-  --text-light:#6e675c;
-  --border:#e7e3da;
-  --shadow:0 4px 6px -1px rgba(24,21,17,0.08),0 2px 4px -1px rgba(24,21,17,0.05);
-  --shadow-lg:0 20px 25px -5px rgba(24,21,17,0.12),0 10px 10px -5px rgba(24,21,17,0.05);
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --white:#171411;
-    --bg:#100e0b;
-    --rose-50:#231c12;
-    --rose-100:#2c2315;
-    --purple-50:#201d18;
-    --purple-100:#2a2620;
-    --text:#f2efe9;
-    --text-light:#a49c8e;
-    --border:#332e27;
-  }
-}
-:root[data-theme="dark"]{
-  --white:#171411;
-  --bg:#100e0b;
-  --rose-50:#231c12;
-  --rose-100:#2c2315;
-  --purple-50:#201d18;
-  --purple-100:#2a2620;
-  --text:#f2efe9;
-  --text-light:#a49c8e;
-  --border:#332e27;
-}
-*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
-html{scroll-behavior:smooth;scroll-padding-top:96px}
-body{
-  background:var(--bg);
-  color:var(--text);
-  font:400 16px/1.6 Inter,system-ui,sans-serif;
-  overflow-x:hidden;
-}
-h1,h2,h3,h4{font-family:"Playfair Display",serif;font-weight:400;line-height:1.2}
-h1{font-size:clamp(2.6rem,5.2vw,4.4rem)}
-h2{font-size:clamp(2rem,4vw,3rem)}
-h3{font-size:1.5rem}
-a{color:inherit;text-decoration:none}
-section{padding:100px 4%;position:relative}
-.wrap{max-width:1440px;margin:auto}
-.lead{color:var(--text-light);max-width:60ch;margin-top:16px;font-size:1.1rem;line-height:1.8}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="pageTitle">Atelier Vespera — Luxury Event Design &amp; Production</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Armenian:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --silk: #FAF7F2;
+      --silk-dark: #F1EAE0;
+      --charcoal: #1B1514;
+      --taupe: #5C504C;
+      --burgundy: #6E2233;
+      --burgundy-dark: #541725;
+      --gold: #B5873F;
+      --border: #E5DCD0;
+      --border-gold: #D5C2A5;
+      --shadow-soft: 0 14px 32px -18px rgba(27, 21, 20, 0.16);
+      --shadow-card: 0 18px 38px -22px rgba(110, 34, 51, 0.18);
+    }
 
-/* ===== LANGUAGE SWITCHING ===== */
-.text-en,.text-ru{display:none}
-.text-hy{display:contents}
-html[lang^="en"] .text-hy{display:none}
-html[lang^="en"] .text-en{display:contents}
-html[lang^="ru"] .text-hy{display:none}
-html[lang^="ru"] .text-en{display:none}
-html[lang^="ru"] .text-ru{display:contents}
-html[lang^="hy"] .text-en,html[lang^="hy"] .text-ru{display:none}
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
 
-.btn{
-  display:inline-block;
-  cursor:pointer;
-  font:600 0.95rem Inter,sans-serif;
-  padding:16px 32px;
-  border-radius:0;
-  background:linear-gradient(135deg,var(--rose-600),var(--purple-700));
-  color:#fff;
-  border:none;
-  transition:all 0.3s ease;
-  box-shadow:var(--shadow);
-}
-.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
-.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--border);box-shadow:none}
-.btn.ghost:hover{background:var(--rose-50);border-color:var(--rose-400)}
-.btn.ghost.on-dark{color:#fff;border-color:rgba(255,255,255,0.45)}
-.btn.ghost.on-dark:hover{background:rgba(255,255,255,0.12);border-color:#fff}
-.btn-lg{padding:18px 44px;font-size:1.05rem;display:inline-flex;align-items:center;gap:10px}
-.btn-lg svg{width:20px;height:20px;flex-shrink:0}
-:focus-visible{outline:2px solid var(--rose-600);outline-offset:2px}
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 78px;
+    }
 
-/* Navigation */
-nav{
-  position:fixed;top:0;left:0;right:0;z-index:50;
-  display:flex;justify-content:space-between;align-items:center;
-  padding:16px 4%;
-  background:var(--white);
-  backdrop-filter:blur(20px);
-  border-bottom:1px solid var(--border);
-}
-nav b{
-  font:700 1.85rem "Playfair Display",serif;
-  color:var(--text);
-  letter-spacing:0.02em;
-}
-nav ul{display:flex;gap:28px;list-style:none;padding:0}
-nav ul a{font-size:1rem;font-weight:500;color:var(--text);transition:color 0.3s}
-nav ul a:hover{color:var(--rose-600)}
-.nav-r{display:flex;gap:10px;align-items:center}
-.tg{
-  background:none;border:1px solid var(--border);color:var(--text);
-  width:40px;height:40px;border-radius:0;cursor:pointer;font-size:1rem;transition:all 0.3s;
-  flex-shrink:0;
-}
-.tg:hover{background:var(--rose-50)}
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background-color: #FFFFFF;
+      background-image: radial-gradient(circle at 80% 0%, rgba(181, 135, 63, 0.08), transparent 45%);
+      color: var(--charcoal);
+      font-family: "Plus Jakarta Sans", "Noto Sans Armenian", system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
 
-/* Language Dropdown - One Box List */
-.lang-dropdown{position:relative;flex-shrink:0}
-.lang-toggle{
-  background:var(--white);border:1px solid var(--border);color:var(--text);
-  padding:9px 14px;font:600 0.8rem Inter,sans-serif;letter-spacing:0.06em;
-  cursor:pointer;display:flex;align-items:center;gap:8px;transition:all 0.3s;
-}
-.lang-toggle:hover{border-color:var(--rose-400)}
-.lang-list{
-  position:absolute;top:100%;right:0;margin-top:8px;
-  background:var(--white);border:1px solid var(--border);
-  box-shadow:var(--shadow-lg);list-style:none;padding:0;
-  min-width:160px;opacity:0;visibility:hidden;transform:translateY(-10px);
-  transition:all 0.3s ease;z-index:60;
-}
-.lang-dropdown.open .lang-list{opacity:1;visibility:visible;transform:translateY(0)}
-.lang-list li button{
-  width:100%;text-align:left;background:none;border:none;
-  padding:12px 16px;font:500 0.85rem Inter,sans-serif;color:var(--text);
-  cursor:pointer;transition:all 0.2s;border-bottom:1px solid var(--border);
-}
-.lang-list li:last-child button{border-bottom:none}
-.lang-list li button:hover,.lang-list li button.on{background:var(--rose-50);color:var(--rose-700)}
+    .font-display {
+      font-family: "Cormorant Garamond", "Noto Sans Armenian", Georgia, serif;
+    }
 
-.burger{
-  display:none;width:40px;height:40px;border:1px solid var(--border);
-  background:none;cursor:pointer;padding:0;flex-shrink:0;
-  flex-direction:column;justify-content:center;align-items:center;gap:4px;
-}
-.burger span{display:block;width:18px;height:2px;background:var(--text);transition:all 0.3s}
-.burger.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
-.burger.open span:nth-child(2){opacity:0}
-.burger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
-.mnav{
-  display:none;position:absolute;top:100%;left:0;right:0;
-  background:var(--white);border-bottom:1px solid var(--border);
-  box-shadow:var(--shadow-lg);max-height:calc(100vh - 70px);overflow:auto;
-}
-.mnav.open{display:block}
-.mnav a.mlink{display:block;padding:15px 5%;border-top:1px solid var(--border);font-weight:500;color:var(--text);transition:all 0.2s}
-.mnav a.mlink:hover{background:var(--rose-50);color:var(--rose-700)}
-.mnav .mbook{display:none;margin:14px 5%;text-align:center}
-@media(max-width:1100px){nav ul{gap:18px}nav ul a{font-size:0.9rem}}
-@media(max-width:900px){
-  nav ul{display:none}
-  .burger{display:flex}
-  nav b{font-size:1.5rem}
-}
-@media(min-width:901px){.mnav{display:none!important}}
-@media(max-width:600px){
-  nav{padding:12px 4%}
-  .nav-r{gap:8px}
-  .lang-toggle{padding:8px 10px;font-size:0.75rem}
-  .tg{width:36px;height:36px}
-  .burger{width:36px;height:36px}
-  .nav-r>.btn{padding:11px 14px;font-size:0.8rem}
-}
-@media(max-width:480px){
-  nav b{font-size:1.35rem}
-  .nav-r>.btn{display:none}
-  .mnav .mbook{display:block}
-}
+    .container {
+      width: 100%;
+      max-width: 1168px;
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
 
-/* ===== HERO SLIDESHOW ===== */
-.hero{padding:0;min-height:100vh;position:relative;background:var(--purple-900)}
-.slides{position:relative;height:100vh;height:100svh;min-height:640px;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none}
-.slide{position:absolute;inset:0;opacity:0;transition:opacity 0.9s ease;display:flex;align-items:center;pointer-events:none}
-.slide.on{opacity:1;z-index:1;pointer-events:auto}
-.slide .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.slide::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(16,13,10,0.82) 0%,rgba(16,13,10,0.55) 55%,rgba(16,13,10,0.25) 100%)}
-.slide-in{position:relative;z-index:2;width:100%;max-width:1440px;margin:auto;padding:150px 6% 130px;color:#fff}
-.slide.on .slide-in{animation:heroIn 0.9s ease both}
-@keyframes heroIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
-.slide .eyebrow{display:inline-block;font-size:0.8rem;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:var(--rose-300);margin-bottom:20px;border-bottom:1px solid rgba(210,185,140,0.4);padding-bottom:10px}
-.slide h1,.slide .h1{color:#fff;font-size:clamp(2.6rem,5.2vw,4.4rem);font-family:"Playfair Display",serif;font-weight:400;line-height:1.2}
-.slide h1 em{display:block;color:var(--rose-300);font-style:italic;margin-top:10px}
-.slide .lead{color:rgba(255,255,255,0.85);margin-top:20px}
-.slide .from{margin-top:16px;font-size:0.95rem;font-weight:600;letter-spacing:0.05em;color:var(--rose-300)}
-.slide .row{display:flex;gap:16px;flex-wrap:wrap;margin-top:34px}
-.hs-arrow{
-  position:absolute;top:50%;transform:translateY(-50%);z-index:4;
-  width:52px;height:52px;border-radius:0;cursor:pointer;
-  background:rgba(20,16,12,0.45);border:1px solid rgba(255,255,255,0.35);
-  color:#fff;font-size:1.5rem;line-height:1;display:grid;place-items:center;
-  transition:all 0.3s;backdrop-filter:blur(4px);
-}
-.hs-arrow:hover{background:var(--rose-600);border-color:var(--rose-600)}
-.hs-prev{left:24px}.hs-next{right:24px}
-.hs-dots{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:4;display:flex;gap:10px}
-.hs-dots button{width:12px;height:12px;border-radius:0;border:1px solid rgba(255,255,255,0.7);background:transparent;cursor:pointer;padding:0;transition:all 0.3s}
-.hs-dots .on{background:#fff;border-color:#fff;width:32px}
-.hs-count{position:absolute;top:118px;right:6%;z-index:4;color:rgba(255,255,255,0.75);font-size:0.8rem;letter-spacing:0.25em}
-.hs-badge{
-  position:absolute;right:6%;bottom:70px;z-index:4;background:var(--white);
-  padding:16px 22px;border-radius:0;box-shadow:var(--shadow-lg);
-}
-.hs-badge b{display:block;font-size:1.8rem;color:var(--rose-600);font-family:"Playfair Display",serif}
-.hs-badge span{font-size:0.85rem;color:var(--text-light)}
-@media(max-width:900px){
-  .slides{min-height:600px}
-  .slide-in{padding:130px 6% 120px}
-  .hs-arrow{width:44px;height:44px}
-  .hs-prev{left:12px}.hs-next{right:12px}
-  .hs-badge{right:16px;bottom:64px;padding:12px 16px}
-  .hs-badge b{font-size:1.4rem}
-  .hs-count{top:104px}
-}
-@media(max-width:600px){
-  .slides{min-height:560px}
-  .slide-in{padding:110px 20px 116px}
-  .slide .eyebrow{font-size:0.68rem;letter-spacing:0.16em;margin-bottom:14px}
-  .slide .lead{font-size:1rem;margin-top:14px}
-  .slide .row{margin-top:24px;gap:10px}
-  .slide .row .btn{flex:1 1 auto;text-align:center;padding:14px 16px;font-size:0.88rem}
-  .hs-arrow{width:40px;height:40px;font-size:1.2rem}
-  .hs-prev{left:10px}.hs-next{right:10px}
-  .hs-badge,.hs-count{display:none}
-  .hs-dots{bottom:18px}
-}
-@media(max-width:480px){
-  .slide h1,.slide .h1{font-size:2.15rem}
-  h2{font-size:1.75rem}
-}
+    @media (min-width: 640px) {
+      .container {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+      }
+    }
 
-/* Stats */
-.stats{
-  background:var(--white);display:grid;grid-template-columns:repeat(4,1fr);gap:40px;text-align:center;padding:60px 4%;
-}
-.stats b{
-  display:block;font:600 clamp(2rem,4vw,3rem) "Playfair Display",serif;
-  background:linear-gradient(135deg,var(--rose-500),var(--rose-700));
-  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
-}
-.stats p{color:var(--text-light);font-size:0.9rem;margin-top:8px}
-@media(max-width:700px){.stats{grid-template-columns:1fr 1fr;gap:28px;padding:44px 5%}}
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
 
-/* About */
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-.about-imgs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.about-imgs img{border-radius:0;height:280px;object-fit:cover;width:100%}
-.about-imgs .ai2{margin-top:40px}
-@media(max-width:900px){
-  .about-grid{grid-template-columns:1fr;gap:36px}
-  .about-imgs .ai2{margin-top:0}
-}
-@media(max-width:600px){.about-imgs img{height:200px}}
+    .hidden {
+      display: none !important;
+    }
 
-/* Services */
-#services{background:var(--white)}
-#services h2,#services .lead{text-align:center}
-#services .lead{margin:0 auto 60px}
-.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
-.sc{
-  background:var(--white);border:1px solid var(--border);border-radius:0;
-  overflow:hidden;transition:all 0.4s ease;cursor:pointer;text-align:left;padding:0;font:inherit;color:inherit;
-}
-.sc:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg);border-color:var(--rose-400)}
-.sc .art{height:240px;overflow:hidden;position:relative}
-.sc .art img{width:100%;height:100%;object-fit:cover;transition:transform 0.6s ease}
-.sc:hover .art img{transform:scale(1.05)}
-.sc .art::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,transparent 0%,rgba(16,13,10,0.4) 100%)}
-.sc .tx{padding:28px}
-.sc h3{font-size:1.35rem;margin-bottom:10px;color:var(--text)}
-.sc p{color:var(--text-light);font-size:0.95rem;line-height:1.6;margin-bottom:16px}
-.sc u{
-  font-weight:600;font-size:0.9rem;color:var(--rose-600);text-decoration:none;
-  display:inline-flex;align-items:center;gap:8px;
-}
-.sc u::after{content:"→";transition:transform 0.3s}
-.sc:hover u::after{transform:translateX(4px)}
-@media(max-width:900px){.svc{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){.svc{grid-template-columns:1fr}.sc .tx{padding:22px}}
+    /* Header & Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
 
-/* Why Section */
-.why{
-  background:var(--white);border:1px solid var(--border);
-  border-radius:0;padding:60px;margin-top:40px;
-}
-.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px}
-.why-item{text-align:center}
-.why-icon{
-  width:64px;height:64px;background:var(--purple-800);
-  border-radius:0;display:grid;place-items:center;margin:0 auto 20px;color:var(--rose-300);
-}
-.why-icon svg{width:28px;height:28px}
-.why-item h3{font-size:1.2rem;margin-bottom:10px}
-.why-item p{color:var(--text-light);font-size:0.9rem;line-height:1.6}
-@media(max-width:900px){.why-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){.why{padding:32px 20px;margin-top:0}.why-grid{grid-template-columns:1fr;gap:28px}}
+    .header-inner {
+      min-height: 68px;
+      padding-top: 0.45rem;
+      padding-bottom: 0.45rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
 
-/* Packages */
-.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:60px}
-.pkc{
-  background:var(--white);border:1px solid var(--border);border-radius:0;
-  padding:40px;display:flex;flex-direction:column;gap:16px;transition:all 0.4s;
-}
-.pkc:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg)}
-.pkc.hot{
-  background:linear-gradient(135deg,var(--rose-600),var(--purple-700));
-  color:#fff;transform:scale(1.05);border:none;
-}
-.pkc.hot:hover{transform:scale(1.05) translateY(-8px)}
-.pkc .pr{font:600 2.5rem "Playfair Display",serif;margin:10px 0}
-.pkc.hot .pr{color:#fff}
-.pkc ul{padding-left:20px;color:var(--text-light);flex:1;line-height:2}
-.pkc.hot ul{color:var(--rose-100)}
-.pkc .btn{width:100%;text-align:center;margin-top:auto}
-.pkc.hot .btn{background:#fff;color:var(--rose-700)}
-.pl-cta{
-  margin-top:48px;background:var(--white);border:1px solid var(--rose-300);
-  padding:36px 32px;text-align:center;display:flex;flex-direction:column;
-  align-items:center;gap:18px;box-shadow:var(--shadow);
-}
-.pl-cta p{color:var(--text-light);font-size:1.05rem;max-width:60ch}
-@media(max-width:900px){.pk{grid-template-columns:1fr}.pkc.hot{transform:none}.pkc.hot:hover{transform:translateY(-8px)}}
-@media(max-width:600px){
-  .pk{margin-top:36px}
-  .pkc{padding:28px 22px}
-  .pl-cta{padding:28px 20px}
-  .pl-cta .btn-lg{width:100%;justify-content:center;padding:16px 20px;font-size:0.95rem}
-}
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      min-width: 0;
+      max-width: 260px;
+    }
 
-/* Reviews */
-.rv{
-  max-width:800px;margin:60px auto 0;text-align:center;
-  background:var(--rose-50);padding:60px;border-radius:0;border:1px solid var(--border);
-}
-.review-container{position:relative;min-height:220px}
-.review-slide{display:none;animation:fadeIn 0.6s ease}
-.review-slide.active{display:block}
-.rv blockquote{font:italic 400 clamp(1.5rem,3vw,2rem) "Playfair Display",serif;line-height:1.6;color:var(--text);margin-bottom:20px}
-.rv cite{font-style:normal;color:var(--text-light);font-weight:600}
-.dots{display:flex;gap:12px;justify-content:center;margin-top:30px}
-.dots button{
-  width:12px;height:12px;border-radius:0;border:2px solid var(--rose-400);
-  background:transparent;cursor:pointer;padding:0;transition:all 0.3s;
-}
-.dots .on{background:var(--rose-600);border-color:var(--rose-600);width:32px}
-@media(max-width:600px){.rv{padding:32px 22px;margin-top:36px}.rv blockquote{font-size:1.25rem}}
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--burgundy) 0%, #8C2F44 100%);
+      color: #FFFFFF;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 6px 14px -6px rgba(110, 34, 51, 0.45);
+    }
 
-/* Gallery */
-.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:16px;margin-top:40px}
-.gal button{border:none;padding:0;cursor:pointer;position:relative;overflow:hidden;border-radius:0;background:none}
-.gal button img{width:100%;height:100%;object-fit:cover;transition:transform 0.6s}
-.gal button:hover img{transform:scale(1.1)}
-.gal .w2{grid-column:span 2}.gal .t2{grid-row:span 2}
-@media(max-width:900px){.gal{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){
-  .gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px;gap:10px}
-  .gal .w2{grid-column:span 2}
-  .gal .t2{grid-row:auto}
-}
+    .brand-title {
+      display: block;
+      font-family: "Cormorant Garamond", "Noto Sans Armenian", Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--charcoal);
+      line-height: 1.15;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
 
-/* BOOKING */
-#book{padding:60px 4%}
-.book{
-  background:linear-gradient(135deg,var(--purple-900),var(--rose-800));
-  color:#fff;border-radius:0;margin:0 auto;overflow:hidden;max-width:1240px;
-}
-.book .wrap{max-width:1150px}
-.book .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;padding:40px 48px}
-.book h2{color:#fff;margin-bottom:10px;font-size:clamp(1.6rem,3vw,2.2rem)}
-.book .lead{color:var(--rose-200);font-size:1rem;margin-top:6px;line-height:1.7}
-.book form{display:grid;gap:12px}
-.book input,.book select,.book textarea{
-  font:inherit;font-size:16px;padding:12px 14px;border-radius:0;
-  border:1px solid rgba(255,255,255,0.25);
-  background:rgba(255,255,255,0.1);color:#fff;width:100%;
-  transition:all 0.3s;
-}
-.book input:focus,.book select:focus,.book textarea:focus{
-  outline:none;border-color:var(--rose-300);background:rgba(255,255,255,0.15);
-}
-.book input::placeholder,.book textarea::placeholder{color:var(--rose-200)}
-.book option{color:var(--text)}
-.book .btn{background:#fff;color:var(--purple-900);font-weight:600;border:none;padding:13px 24px}
-.book .btn:hover{background:var(--rose-100)}
-.ok{
-  display:none;font:italic 1.4rem "Playfair Display",serif;
-  color:var(--rose-200);text-align:center;margin-top:10px;
-}
+    .brand-sub {
+      display: block;
+      font-size: 0.6875rem;
+      font-weight: 500;
+      color: var(--taupe);
+      line-height: 1.25;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
 
-/* Contact */
-.visit{display:grid;grid-template-columns:1.25fr 1fr;gap:36px;align-items:stretch}
-.map{position:relative;min-height:440px;border:1px solid var(--border);background:var(--purple-50)}
-.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.maplink{
-  position:absolute;left:16px;bottom:16px;z-index:2;background:var(--white);
-  padding:10px 16px;font-size:0.85rem;font-weight:600;color:var(--rose-700);
-  box-shadow:var(--shadow);display:inline-flex;align-items:center;gap:8px;transition:all 0.3s;
-}
-.maplink:hover{background:var(--rose-50)}
-.vinfo{display:flex;flex-direction:column;gap:20px}
-.vcard{
-  background:var(--white);border:1px solid var(--border);border-radius:0;
-  padding:26px 28px;display:flex;gap:20px;align-items:flex-start;flex:1;transition:all 0.3s;
-}
-.vcard:hover{border-color:var(--rose-400);box-shadow:var(--shadow)}
-.vicon{
-  width:46px;height:46px;flex-shrink:0;background:var(--purple-800);color:var(--rose-300);
-  display:grid;place-items:center;border-radius:0;
-}
-.vicon svg{width:22px;height:22px}
-.vcard h3{font-size:1.15rem;margin-bottom:6px}
-.vcard p{color:var(--text-light);font-size:0.95rem;line-height:1.8}
-.vcard a{color:inherit;transition:color 0.3s}
-.vcard a:hover{color:var(--rose-600)}
-@media(max-width:900px){.visit{grid-template-columns:1fr}.map{min-height:320px}}
-@media(max-width:600px){.vcard{padding:20px;gap:14px}.vinfo{gap:14px}}
+    .desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 1.2rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--taupe);
+    }
 
-/* Footer */
-footer{background:var(--purple-900);color:var(--purple-200);padding:60px 4% 40px;text-align:center}
-footer b{display:block;font:600 2.5rem "Playfair Display",serif;color:#fff;margin-bottom:10px}
-footer>span{display:block;margin-bottom:24px;letter-spacing:0.2em;text-transform:uppercase;font-size:0.75rem;color:var(--rose-300)}
-.soc{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:20px 0 28px}
-.soc a{
-  display:inline-flex;align-items:center;gap:9px;padding:11px 18px;
-  border:1px solid rgba(255,255,255,0.25);color:#fff;font-weight:500;font-size:0.9rem;
-  transition:all 0.3s;border-radius:0;
-}
-.soc a svg{width:18px;height:18px;flex-shrink:0}
-.soc a:hover{border-color:var(--rose-400);background:rgba(171,138,82,0.15);color:var(--rose-300)}
-.fl{display:flex;gap:24px;justify-content:center;flex-wrap:wrap;margin:20px 0}
-footer .fl a{color:#fff;font-weight:500;transition:color 0.3s;font-size:0.9rem}
-footer .fl a:hover{color:var(--rose-300)}
-footer small{display:block;margin-top:30px;opacity:0.6;font-size:0.85rem}
-@media(max-width:600px){
-  footer b{font-size:2rem}
-  .soc{gap:10px}
-  .soc a{padding:10px 14px;font-size:0.82rem}
-  .fl{gap:14px}
-}
+    .desktop-nav a {
+      color: inherit;
+      text-decoration: none;
+      white-space: nowrap;
+      padding: 0.25rem 0;
+      border-bottom: 1.5px solid transparent;
+      transition: color 0.18s ease, border-color 0.18s ease;
+    }
 
-/* Modal */
-.modal{
-  position:fixed;inset:0;z-index:100;display:none;place-items:center;
-  padding:20px;background:rgba(12,10,8,0.8);backdrop-filter:blur(8px);
-}
-.modal.on{display:grid;animation:fadeIn 0.3s}
-@keyframes fadeIn{from{opacity:0}}
-.pane{
-  background:var(--white);color:var(--text);width:min(960px,100%);
-  max-height:90vh;overflow:auto;border-radius:0;
-  display:grid;grid-template-columns:1fr 1.2fr;
-  animation:pop 0.5s cubic-bezier(0.2,1.2,0.3,1);
-}
-@keyframes pop{from{transform:scale(0.9) translateY(20px);opacity:0}}
-.pane .side{
-  background:var(--purple-800);
-  padding:40px;display:flex;flex-direction:column;justify-content:flex-end;
-  min-height:300px;position:relative;overflow:hidden;
-}
-.pane .side img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.35}
-.pane .side .cap{position:relative;z-index:1;color:#fff}
-.pane .side .cap p{color:rgba(255,255,255,0.8)}
-.pane .body{padding:40px}
-.x{
-  position:absolute;top:20px;right:20px;width:40px;height:40px;
-  border-radius:0;border:1px solid rgba(255,255,255,0.4);background:rgba(20,16,12,0.5);color:#fff;
-  cursor:pointer;font-size:1.2rem;display:grid;place-items:center;
-  transition:all 0.3s;z-index:10;
-}
-.x:hover{background:var(--rose-600);border-color:var(--rose-600)}
-.item{
-  display:flex;justify-content:space-between;gap:20px;align-items:center;
-  padding:18px 0;border-bottom:1px solid var(--border);
-  animation:slide 0.5s forwards;opacity:0;
-}
-@keyframes slide{from{transform:translateX(20px);opacity:0}to{transform:translateX(0);opacity:1}}
-.item b{display:block;font-weight:600}
-.item small{color:var(--text-light);font-size:0.9rem}
-.item .pr{font:600 1.3rem "Playfair Display",serif;color:var(--rose-700);white-space:nowrap}
-.pl-h{
-  font:600 1rem Inter,sans-serif;letter-spacing:0.1em;text-transform:uppercase;
-  color:var(--rose-700);margin:26px 0 4px;padding-bottom:8px;border-bottom:2px solid var(--rose-300);
-}
-.pl-h:first-child{margin-top:0}
-@media(max-width:700px){
-  .modal{padding:12px}
-  .pane{grid-template-columns:1fr;max-height:92vh}
-  .pane .side{min-height:200px;padding:26px 22px}
-  .pane .body{padding:26px 20px}
-  .item{padding:14px 0;gap:12px}
-  .item .pr{font-size:1.1rem}
-  .item b{font-size:0.95rem}
-}
+    .desktop-nav a:hover {
+      color: var(--burgundy);
+      border-bottom-color: var(--gold);
+    }
 
-/* WhatsApp Float */
-.wa{
-  position:fixed;right:24px;bottom:24px;z-index:60;
-  width:58px;height:58px;border-radius:0;background:#25d366;
-  color:#fff;display:grid;place-items:center;
-  box-shadow:var(--shadow-lg);transition:transform 0.3s;
-}
-.wa svg{width:30px;height:30px}
-.wa:hover{transform:scale(1.08)}
-@media(max-width:600px){
-  .wa{right:14px;bottom:calc(14px + env(safe-area-inset-bottom));width:52px;height:52px}
-  .wa svg{width:26px;height:26px}
-}
+    @media (min-width: 900px) {
+      .desktop-nav {
+        display: flex;
+      }
+    }
 
-/* Reveal Animation */
-.reveal{opacity:0;transform:translateY(30px);transition:all 0.8s ease}
-.reveal.active{opacity:1;transform:translateY(0)}
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-shrink: 0;
+    }
 
-/* Global mobile spacing */
-@media(max-width:900px){section{padding:70px 5%}}
-@media(max-width:600px){
-  section{padding:56px 5%}
-  .lead{font-size:1rem}
-}
-</style>
+    .lang-wrap {
+      position: relative;
+    }
+
+    .lang-select {
+      appearance: none;
+      min-height: 38px;
+      border-radius: 999px;
+      background-color: var(--silk);
+      color: var(--charcoal);
+      border: 1px solid var(--border-gold);
+      padding: 0.35rem 1.8rem 0.35rem 0.8rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .lang-select:hover {
+      background-color: var(--silk-dark);
+    }
+
+    .lang-arrow {
+      pointer-events: none;
+      position: absolute;
+      right: 0.65rem;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 0.625rem;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 40px;
+      border-radius: 0.875rem;
+      background-color: var(--burgundy);
+      color: #FFFFFF;
+      border: 1px solid var(--burgundy);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      line-height: 1.25;
+      padding: 0.5rem 1.15rem;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.18s ease, transform 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--burgundy-dark);
+    }
+
+    .btn-pill {
+      border-radius: 999px;
+      min-height: 38px;
+      font-size: 0.75rem;
+      padding: 0.375rem 1rem;
+      white-space: nowrap;
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      border-radius: 0.875rem;
+      background-color: var(--silk);
+      color: var(--charcoal);
+      border: 1px solid var(--border-gold);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      line-height: 1.25;
+      padding: 0.5rem 1.1rem;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.18s ease, border-color 0.18s ease;
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--silk-dark);
+      border-color: var(--gold);
+    }
+
+    .mobile-menu-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      background-color: var(--silk);
+      border: 1px solid var(--border-gold);
+      color: var(--charcoal);
+      cursor: pointer;
+    }
+
+    @media (min-width: 900px) {
+      .mobile-menu-btn,
+      #mobileDrawer {
+        display: none !important;
+      }
+      .header-book-desktop {
+        display: inline-flex !important;
+      }
+    }
+
+    .header-book-desktop {
+      display: none;
+    }
+
+    #mobileDrawer {
+      background-color: #FFFFFF;
+      border-top: 1px solid var(--border);
+      padding: 1rem;
+    }
+
+    .mobile-nav-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .mobile-nav-list a {
+      padding: 0.45rem 0.25rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--charcoal);
+      text-decoration: none;
+    }
+
+    .mobile-nav-list a:hover {
+      color: var(--burgundy);
+    }
+
+    /* Sections */
+    .section-silk {
+      background-color: var(--silk);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 3.25rem 0;
+    }
+
+    .section-white {
+      background-color: #FFFFFF;
+      padding: 3.25rem 0;
+    }
+
+    @media (min-width: 640px) {
+      .section-silk,
+      .section-white {
+        padding: 4.15rem 0;
+      }
+    }
+
+    /* 1. Intro Hero */
+    .hero-section {
+      padding: 2rem 0 3.25rem;
+    }
+
+    @media (min-width: 640px) {
+      .hero-section {
+        padding: 2.85rem 0 3.75rem;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    @media (min-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        gap: 2.25rem;
+      }
+      .hero-copy {
+        grid-column: span 6 / span 6;
+        min-width: 0;
+      }
+      .hero-visual {
+        grid-column: span 6 / span 6;
+        min-width: 0;
+      }
+    }
+
+    .eyebrow-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      max-width: 100%;
+      border-radius: 999px;
+      background-color: var(--silk);
+      border: 1px solid var(--border-gold);
+      padding: 0.3rem 0.85rem;
+      font-size: 0.6875rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--burgundy);
+      line-height: 1.3;
+    }
+
+    .eyebrow-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background-color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .hero-h1 {
+      margin: 0.9rem 0 0;
+      font-size: 2.25rem;
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -0.015em;
+      color: var(--charcoal);
+      overflow-wrap: break-word;
+    }
+
+    @media (min-width: 640px) {
+      .hero-h1 {
+        font-size: 2.85rem;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero-h1 {
+        font-size: 3.1rem;
+      }
+    }
+
+    .hero-sub {
+      margin: 1rem 0 0;
+      font-size: 0.9375rem;
+      line-height: 1.65;
+      color: var(--taupe);
+      max-width: 42rem;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.35rem;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin-top: 1.6rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      max-width: 34rem;
+    }
+
+    .stat-box {
+      min-width: 0;
+      padding: 0.55rem 0.65rem;
+      border-radius: 0.85rem;
+      background-color: var(--silk);
+      border: 1px solid var(--border);
+    }
+
+    .stat-num {
+      display: block;
+      font-size: 1.35rem;
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--burgundy);
+      overflow-wrap: break-word;
+    }
+
+    @media (min-width: 640px) {
+      .stat-num {
+        font-size: 1.5rem;
+      }
+    }
+
+    .stat-lbl {
+      display: block;
+      margin-top: 0.25rem;
+      font-size: 0.72rem;
+      line-height: 1.35;
+      color: var(--taupe);
+      overflow-wrap: break-word;
+    }
+
+    .hero-frame {
+      border-radius: 1.5rem;
+      background-color: var(--silk);
+      border: 1px solid var(--border-gold);
+      padding: 0.9rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .hero-showcase-media {
+      position: relative;
+      border-radius: 1rem;
+      overflow: hidden;
+      aspect-ratio: 16 / 10;
+      background-color: var(--charcoal);
+      border: 1px solid var(--border-gold);
+    }
+
+    .hero-showcase-media video,
+    .hero-showcase-media canvas {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* 2. Photo + Text Editorial Spotlight */
+    .spotlight-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+      align-items: center;
+    }
+
+    @media (min-width: 1024px) {
+      .spotlight-grid {
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        gap: 2.5rem;
+      }
+      .spotlight-photo-col {
+        grid-column: span 6 / span 6;
+      }
+      .spotlight-text-col {
+        grid-column: span 6 / span 6;
+      }
+    }
+
+    .spotlight-photo-card {
+      border-radius: 1.5rem;
+      overflow: hidden;
+      border: 1px solid var(--border-gold);
+      background-color: #FFFFFF;
+      aspect-ratio: 4 / 3;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .spotlight-photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .section-tag {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--gold);
+      line-height: 1.35;
+    }
+
+    .section-h2 {
+      margin: 0.35rem 0 0;
+      font-size: 1.9rem;
+      font-weight: 600;
+      line-height: 1.15;
+      color: var(--charcoal);
+      overflow-wrap: break-word;
+    }
+
+    @media (min-width: 640px) {
+      .section-h2 {
+        font-size: 2.35rem;
+      }
+    }
+
+    .section-lead {
+      margin: 0.55rem 0 0;
+      font-size: 0.9375rem;
+      line-height: 1.65;
+      color: var(--taupe);
+      max-width: 46rem;
+    }
+
+    /* 3. Three-Photo Event Slideshow */
+    .slideshow-shell {
+      margin-top: 1.75rem;
+      border-radius: 1.5rem;
+      background-color: var(--silk);
+      border: 1px solid var(--border-gold);
+      padding: 0.9rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    @media (min-width: 640px) {
+      .slideshow-shell {
+        padding: 1.25rem;
+      }
+    }
+
+    .slideshow-stage {
+      position: relative;
+      border-radius: 1rem;
+      overflow: hidden;
+      aspect-ratio: 16 / 9;
+      background-color: var(--silk-dark);
+      border: 1px solid var(--border-gold);
+    }
+
+    .slideshow-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .slide-counter {
+      position: absolute;
+      top: 0.75rem;
+      left: 0.75rem;
+      border-radius: 999px;
+      background-color: rgba(255, 255, 255, 0.95);
+      border: 1px solid var(--border-gold);
+      padding: 0.25rem 0.75rem;
+      font-size: 0.6875rem;
+      font-weight: 700;
+      color: var(--charcoal);
+    }
+
+    .slideshow-footer {
+      margin-top: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    @media (min-width: 720px) {
+      .slideshow-footer {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .slide-dots {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .slide-dot-btn {
+      min-height: 36px;
+      border-radius: 999px;
+      padding: 0.25rem 0.85rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      border: 1px solid var(--border-gold);
+      cursor: pointer;
+      transition: background-color 0.18s ease, color 0.18s ease;
+    }
+
+    .slide-dot-btn.active {
+      background-color: var(--burgundy);
+      color: #FFFFFF;
+      border-color: var(--burgundy);
+    }
+
+    .slide-dot-btn:not(.active) {
+      background-color: #FFFFFF;
+      color: var(--charcoal);
+    }
+
+    .slide-dot-btn:not(.active):hover {
+      background-color: var(--silk-dark);
+    }
+
+    .slide-arrows {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-shrink: 0;
+    }
+
+    /* Cards & Grids */
+    .luxury-card {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 1.25rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .luxury-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-card);
+      border-color: var(--gold);
+    }
+
+    .celeb-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    @media (min-width: 640px) {
+      .celeb-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1080px) {
+      .celeb-grid {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+      }
+    }
+
+    .celeb-card {
+      padding: 1.2rem;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.75rem;
+      min-width: 0;
+    }
+
+    .packages-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    @media (min-width: 820px) {
+      .packages-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .pkg-card {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.25rem;
+      min-width: 0;
+    }
+
+    .pkg-card.featured {
+      border-color: var(--gold);
+      background: linear-gradient(180deg, #FFFFFF 0%, #FDFAF6 100%);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .pkg-feature-list {
+      list-style: none;
+      margin: 1rem 0 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      font-size: 0.8125rem;
+      line-height: 1.45;
+      color: var(--taupe);
+    }
+
+    .gallery-header {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-bottom: 1.75rem;
+    }
+
+    @media (min-width: 768px) {
+      .gallery-header {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .filter-pill {
+      min-height: 36px;
+      border-radius: 999px;
+      padding: 0.3rem 0.85rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      border: 1px solid var(--border-gold);
+      cursor: pointer;
+      transition: background-color 0.18s ease, color 0.18s ease;
+    }
+
+    .filter-pill.active {
+      background-color: var(--burgundy);
+      color: #FFFFFF;
+      border-color: var(--burgundy);
+    }
+
+    .filter-pill:not(.active) {
+      background-color: var(--silk);
+      color: var(--charcoal);
+    }
+
+    .filter-pill:not(.active):hover {
+      background-color: var(--silk-dark);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 640px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .gallery-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .gallery-tile {
+      overflow: hidden;
+      padding: 0;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .gallery-thumb {
+      aspect-ratio: 4 / 3;
+      width: 100%;
+      overflow: hidden;
+      background-color: var(--silk);
+    }
+
+    .gallery-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Estimator */
+    .estimator-card {
+      border-radius: 1.5rem;
+      background-color: #FFFFFF;
+      border: 1px solid var(--border-gold);
+      padding: 1.5rem;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      align-items: start;
+      box-shadow: var(--shadow-soft);
+    }
+
+    @media (min-width: 640px) {
+      .estimator-card {
+        padding: 2rem;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .estimator-card {
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+      }
+      .est-left {
+        grid-column: span 7 / span 7;
+        min-width: 0;
+      }
+      .est-right {
+        grid-column: span 5 / span 5;
+        min-width: 0;
+      }
+    }
+
+    .disclaimer-box {
+      margin-top: 0.75rem;
+      border-radius: 1rem;
+      background-color: var(--silk);
+      border: 1px solid var(--border-gold);
+      padding: 0.85rem 1rem;
+      font-size: 0.78rem;
+      line-height: 1.55;
+      color: var(--taupe);
+    }
+
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.85rem;
+    }
+
+    @media (min-width: 640px) {
+      .form-grid-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .field-label {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--charcoal);
+      margin-bottom: 0.35rem;
+      line-height: 1.35;
+    }
+
+    .field-input,
+    .field-select,
+    .field-textarea {
+      width: 100%;
+      border-radius: 0.75rem;
+      background-color: var(--silk);
+      border: 1px solid var(--border-gold);
+      padding: 0.55rem 0.85rem;
+      font-size: 0.875rem;
+      font-family: inherit;
+      color: var(--charcoal);
+    }
+
+    .field-input,
+    .field-select {
+      min-height: 42px;
+    }
+
+    .field-input:focus,
+    .field-select:focus,
+    .field-textarea:focus {
+      outline: none;
+      border-color: var(--gold);
+    }
+
+    .addons-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.6rem;
+      font-size: 0.78rem;
+    }
+
+    @media (min-width: 640px) {
+      .addons-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .addon-chip {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      border-radius: 0.75rem;
+      background-color: var(--silk);
+      border: 1px solid var(--border);
+      padding: 0.55rem 0.75rem;
+      cursor: pointer;
+      line-height: 1.35;
+      overflow-wrap: break-word;
+    }
+
+    .addon-chip input {
+      accent-color: var(--burgundy);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .est-summary-box {
+      border-radius: 1.5rem;
+      background-color: var(--silk);
+      border: 1px solid var(--border-gold);
+      padding: 1.4rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--silk);
+      border-top: 1px solid var(--border);
+      color: var(--charcoal);
+    }
+
+    .footer-grid {
+      padding: 2.5rem 0;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      font-size: 0.78rem;
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding: 1rem;
+      text-align: center;
+      font-size: 0.72rem;
+      color: var(--taupe);
+    }
+
+    /* Modals */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      background-color: rgba(27, 21, 20, 0.58);
+      backdrop-filter: blur(4px);
+      overflow-y: auto;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: 1.5rem;
+      background-color: #FFFFFF;
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 24px 48px -12px rgba(27, 21, 20, 0.28);
+      padding: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    @media (min-width: 640px) {
+      .modal-card {
+        padding: 1.75rem;
+      }
+    }
+
+    .modal-card.sm {
+      max-width: 32rem;
+    }
+
+    .modal-card.lg {
+      max-width: 44rem;
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.75rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.85rem;
+    }
+
+    .close-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 999px;
+      background-color: var(--silk);
+      border: 1px solid var(--border-gold);
+      color: var(--charcoal);
+      font-weight: 700;
+      font-size: 0.75rem;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .close-btn:hover {
+      background-color: var(--silk-dark);
+    }
+  </style>
 </head>
 <body>
-<div id="lumiere-app">
 
-<nav>
-  <b>Lumière</b>
-  <ul>
-    <li><a href="#about"><span class="text-hy">Մեր Մասին</span><span class="text-en">About</span><span class="text-ru">О нас</span></a></li>
-    <li><a href="#services"><span class="text-hy">Ծառայություններ</span><span class="text-en">Services</span><span class="text-ru">Услуги</span></a></li>
-    <li><a href="#packages"><span class="text-hy">Խնամքի Փաթեթներ</span><span class="text-en">Packages</span><span class="text-ru">Пакеты</span></a></li>
-    <li><a href="#gallery"><span class="text-hy">Պատկերասրահ</span><span class="text-en">Gallery</span><span class="text-ru">Галерея</span></a></li>
-    <li><a href="#contact"><span class="text-hy">Կապ Մեզ Հետ</span><span class="text-en">Contact</span><span class="text-ru">Контакты</span></a></li>
-  </ul>
-  <div class="nav-r">
-    <div class="lang-dropdown" id="langDropdown">
-      <button type="button" class="lang-toggle" id="langToggle">
-        <span id="currentLang">HY</span>
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
-      </button>
-      <ul class="lang-list">
-        <li><button type="button" data-lang="hy" class="on">HY — Հայերեն</button></li>
-        <li><button type="button" data-lang="en">EN — English</button></li>
-        <li><button type="button" data-lang="ru">RU — Русский</button></li>
-      </ul>
-    </div>
-    <button class="tg" id="theme" aria-label="Toggle theme">◐</button>
-    <a class="btn" href="#book"><span class="text-hy">Ամրագրել Այց</span><span class="text-en">Book Now</span><span class="text-ru">Записаться</span></a>
-    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
-  </div>
-  <div class="mnav" id="mnav">
-    <a class="mlink" href="#about"><span class="text-hy">Մեր Մասին</span><span class="text-en">About</span><span class="text-ru">О нас</span></a>
-    <a class="mlink" href="#services"><span class="text-hy">Ծառայություններ</span><span class="text-en">Services</span><span class="text-ru">Услуги</span></a>
-    <a class="mlink" href="#packages"><span class="text-hy">Խնամքի Փաթեթներ</span><span class="text-en">Packages</span><span class="text-ru">Пакеты</span></a>
-    <a class="mlink" href="#gallery"><span class="text-hy">Պատկերասրահ</span><span class="text-en">Gallery</span><span class="text-ru">Галерея</span></a>
-    <a class="mlink" href="#contact"><span class="text-hy">Կապ Մեզ Հետ</span><span class="text-en">Contact</span><span class="text-ru">Контакты</span></a>
-    <a class="btn mbook" href="#book"><span class="text-hy">Ամրագրել Այց</span><span class="text-en">Book Now</span><span class="text-ru">Записаться</span></a>
-  </div>
-</nav>
-
-<!-- HERO SLIDESHOW -->
-<section class="hero" id="hero">
-  <div class="slides" id="hs">
-    <!-- Slide 1: Updated Image -->
-    <div class="slide on">
-      <img src="Screenshot 2026-11-25 235421.png" alt="Lumière Aesthetic Center" class="bgimg">
-      <div class="slide-in">
-        <span class="eyebrow">Պրեմիում Դասի Խնամք</span>
-        <h1>Բացահայտեք Ձեր <em>Իրական Գեղեցկությունը</em></h1>
-        <p class="lead">Էսթետիկ խնամքի և երիտասարդության պահպանման նորարարական մոտեցումներ՝ միջազգային չափանիշներին համապատասխան:</p>
-        <div class="row">
-          <a href="#book" class="btn btn-lg"><span class="text-hy">Գրանցվել Այցելության</span><span class="text-en">Book Appointment</span><span class="text-ru">Записаться</span></a>
-          <a href="#services" class="btn ghost on-dark btn-lg"><span class="text-hy">Մեր Ծառայությունները</span><span class="text-en">Our Services</span><span class="text-ru">Наши услуги</span></a>
+  <!-- Top Navigation Header -->
+  <header>
+    <div class="container header-inner">
+      <a href="#top" class="brand-link">
+        <span class="brand-mark">V</span>
+        <div style="min-width:0;">
+          <span class="brand-title">Atelier Vespera</span>
+          <span id="brandSub" class="brand-sub">Event Design &amp; Production · Yerevan</span>
         </div>
-      </div>
-    </div>
-    <!-- Slide 2: Kept as requested previously -->
-    <div class="slide">
-      <img src="u_k06i0jyo0w-ai-generated-8270432_1920.jpg" alt="Professional Aesthetic Care" class="bgimg">
-      <div class="slide-in">
-        <span class="eyebrow">Անհատական Մոտեցում</span>
-        <h1>Գեղեցկություն՝ Ստեղծված <em>Մասնագիտական Ձեռքերով</em></h1>
-        <p class="lead">Յուրաքանչյուր հաճախորդի եզակի գեղեցկությունը ընդգծող անհատականացված ծրագրեր և բարձրագույն որակի սպասարկում:</p>
-        <div class="row">
-          <a href="#packages" class="btn btn-lg"><span class="text-hy">Դիտել Փաթեթները</span><span class="text-en">View Packages</span><span class="text-ru">Смотреть пакеты</span></a>
-        </div>
-      </div>
-    </div>
-    <!-- Slide 3: Updated Image -->
-    <div class="slide">
-      <img src="Screenshot 2026-11-25 235547.png" alt="Innovative Technologies" class="bgimg">
-      <div class="slide-in">
-        <span class="eyebrow">Նորարարական Տեխնոլոգիաներ</span>
-        <h1>Աշխարհի Առաջատար <em>Սարքավորումներ</em></h1>
-        <p class="lead">FDA-ի կողմից հաստատված տեխնոլոգիաներ և փորձառու մասնագետներ Ձեր անվտանգության և առավելագույն արդյունքի համար:</p>
-        <div class="row">
-          <a href="#contact" class="btn btn-lg"><span class="text-hy">Կապ Մեզ Հետ</span><span class="text-en">Contact Us</span><span class="text-ru">Связаться с нами</span></a>
-        </div>
-      </div>
-    </div>
-  </div>
-  <button class="hs-arrow hs-prev" id="hsp" aria-label="Previous slide">‹</button>
-  <button class="hs-arrow hs-next" id="hsn" aria-label="Next slide">›</button>
-  <div class="hs-dots" id="hsd"></div>
-  <div class="hs-count" id="hsc"></div>
-  <div class="hs-badge">
-    <b>4.9★</b>
-    <span><span class="text-hy">8,400+ դրական արձագանք</span><span class="text-en">Based on 8,400+ reviews</span><span class="text-ru">На основе 8 400+ отзывов</span></span>
-  </div>
-</section>
-
-<div class="stats reveal">
-  <div><b data-n="12">0</b><p><span class="text-hy">Տարիների Փորձ</span><span class="text-en">Years Experience</span><span class="text-ru">Лет опыта</span></p></div>
-  <div><b data-n="8400">0</b><p><span class="text-hy">Վստահող Հաճախորդներ</span><span class="text-en">Trusting Clients</span><span class="text-ru">Довольных клиентов</span></p></div>
-  <div><b data-n="15">0</b><p><span class="text-hy">Միջազգային Սերտիֆիկատներ</span><span class="text-en">Global Certifications</span><span class="text-ru">Международных сертификатов</span></p></div>
-  <div><b data-n="98">0</b><p><span class="text-hy">% Բարձր Արդյունավետություն</span><span class="text-en">% High Efficiency</span><span class="text-ru">% Высокая эффективность</span></p></div>
-</div>
-
-<section id="about" class="reveal">
-  <div class="wrap about-grid">
-    <div class="about-imgs">
-      <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&q=80" alt="Clinic Interior">
-      <img class="ai2" src="billyjocatbagan-interior-5413351_1920.jpg" alt="Professional Specialist">
-    </div>
-    <div>
-      <span class="eyebrow" style="color:var(--rose-600);border-color:var(--rose-300)"><span class="text-hy">Մեր Պատմությունը</span><span class="text-en">Our Story</span><span class="text-ru">Наша история</span></span>
-      <h2><span class="text-hy">Գեղեցկություն՝ Միավորված Բժշկական Ճշգրտության Հետ</span><span class="text-en">Beauty Meets Medical Precision</span><span class="text-ru">Красота встречается с медицинской точностью</span></h2>
-      <p class="lead"><span class="text-hy">Lumière-ի առաքելությունն է բացահայտել Ձեր բնական գեղեցկությունը՝ միավորելով բժշկական անվտանգությունը արվեստի նրբագեղության հետ: Մենք առաջարկում ենք անհատականացված լուծումներ՝ հիմնված վերջին գիտական նվաճումների վրա:</span><span class="text-en">At Lumière, our mission is to reveal your natural beauty by combining medical safety with artistic elegance. We offer personalized solutions based on the latest scientific advancements.</span><span class="text-ru">Наша миссия в Lumière — раскрыть вашу естественную красоту, объединяя медицинскую безопасность с художественной элегантностью. Мы предлагаем персонализированные решения на основе новейших научных достижений.</span></p>
-      <a href="#services" class="btn" style="margin-top:24px"><span class="text-hy">Ծանոթանալ Ծառայություններին</span><span class="text-en">Explore Services</span><span class="text-ru">Изучить услуги</span></a>
-    </div>
-  </div>
-</section>
-
-<section id="services" class="reveal">
-  <div class="wrap">
-    <h2><span class="text-hy">Մեր Ծառայությունները</span><span class="text-en">Our Services</span><span class="text-ru">Наши услуги</span></h2>
-    <p class="lead"><span class="text-hy">Համապարփակ խնամք Ձեր դեմքի և մարմնի համար՝ օգտագործելով առաջադեմ տեխնոլոգիաներ:</span><span class="text-en">Comprehensive care for your face and body using advanced technologies.</span><span class="text-ru">Комплексный уход за лицом и телом с использованием передовых технологий.</span></p>
-    <div class="svc">
-      <button class="sc" onclick="openModal('modal1')">
-        <div class="art"><img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=600&q=80" alt="Facial Aesthetics"></div>
-        <div class="tx">
-          <h3><span class="text-hy">Դեմքի Էսթետիկա</span><span class="text-en">Facial Aesthetics</span><span class="text-ru">Эстетика лица</span></h3>
-          <p><span class="text-hy">Բոտոքս, հիալուրոնաթթվի ներարկումներ և մաշկի որակի բարելավում:</span><span class="text-en">Botox, hyaluronic acid fillers, and skin quality enhancement.</span><span class="text-ru">Ботокс, филлеры гиалуроновой кислоты и улучшение качества кожи.</span></p>
-          <u><span class="text-hy">Դիտել տարբերակները</span><span class="text-en">View options</span><span class="text-ru">Смотреть варианты</span></u>
-        </div>
-      </button>
-      <button class="sc" onclick="openModal('modal2')">
-        <div class="art"><img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=600&q=80" alt="Body Contouring"></div>
-        <div class="tx">
-          <h3><span class="text-hy">Մարմնի Ձևավորում</span><span class="text-en">Body Contouring</span><span class="text-ru">Коррекция фигуры</span></h3>
-          <p><span class="text-hy">Ոչ վիրահատական մեթոդներ մարմնի համամասնությունները կատարելագործելու համար:</span><span class="text-en">Non-surgical methods to perfect your body proportions.</span><span class="text-ru">Нехирургические методы для совершенствования пропорций тела.</span></p>
-          <u><span class="text-hy">Դիտել տարբերակները</span><span class="text-en">View options</span><span class="text-ru">Смотреть варианты</span></u>
-        </div>
-      </button>
-      <button class="sc" onclick="openModal('modal3')">
-        <div class="art"><img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=600&q=80" alt="Skin Rejuvenation"></div>
-        <div class="tx">
-          <h3><span class="text-hy">Մաշկի Երիտասարդացում</span><span class="text-en">Skin Rejuvenation</span><span class="text-ru">Омоложение кожи</span></h3>
-          <p><span class="text-hy">Լազերային թերապիա, պիլինգներ և կոլագենի խթանման ծրագրեր:</span><span class="text-en">Laser therapy, peels, and collagen stimulation programs.</span><span class="text-ru">Лазерная терапия, пилинги и программы стимуляции коллагена.</span></p>
-          <u><span class="text-hy">Դիտել տարբերակները</span><span class="text-en">View options</span><span class="text-ru">Смотреть варианты</span></u>
-        </div>
-      </button>
-    </div>
-  </div>
-</section>
-
-<section id="packages" class="reveal">
-  <div class="wrap">
-    <h2 style="text-align:center"><span class="text-hy">Խնամքի Փաթեթներ</span><span class="text-en">Care Packages</span><span class="text-ru">Пакеты ухода</span></h2>
-    <p class="lead" style="text-align:center"><span class="text-hy">Ընտրեք Ձեզ համար հարմարավետ համալիր խնամքի ծրագիր:</span><span class="text-en">Choose a comprehensive care program that suits you.</span><span class="text-ru">Выберите комплексную программу ухода, которая вам подходит.</span></p>
-    <div class="pk">
-      <div class="pkc">
-        <h3><span class="text-hy">Բազային Խնամք</span><span class="text-en">Basic Care</span><span class="text-ru">Базовый уход</span></h3>
-        <div class="pr">35,000 <span style="font-size:1rem">AMD</span></div>
-        <ul>
-          <li><span class="text-hy">Մաշկի խորը մաքրում</span><span class="text-en">Deep skin cleansing</span><span class="text-ru">Глубокая очистка кожи</span></li>
-          <li><span class="text-hy">Հիդրատացնող մասկա</span><span class="text-en">Hydrating mask</span><span class="text-ru">Увлажняющая маска</span></li>
-          <li><span class="text-hy">Խորհրդատվություն</span><span class="text-en">Consultation</span><span class="text-ru">Консультация</span></li>
-        </ul>
-        <button class="btn ghost" style="width:100%;text-align:center" onclick="openModal('modal-all-prices')"><span class="text-hy">Մանրամասն</span><span class="text-en">Details</span><span class="text-ru">Подробности</span></button>
-      </div>
-      <div class="pkc hot">
-        <h3><span class="text-hy">Պրեմիում Երիտասարդություն</span><span class="text-en">Premium Youth</span><span class="text-ru">Премиум молодость</span></h3>
-        <div class="pr">85,000 <span style="font-size:1rem">AMD</span></div>
-        <ul>
-          <li><span class="text-hy">Բոլոր բազային ծառայությունները</span><span class="text-en">All basic services</span><span class="text-ru">Все базовые услуги</span></li>
-          <li><span class="text-hy">Բոտոքս (1 գոտի)</span><span class="text-en">Botox (1 area)</span><span class="text-ru">Ботокс (1 зона)</span></li>
-          <li><span class="text-hy">PRP թերապիա</span><span class="text-en">PRP therapy</span><span class="text-ru">PRP-терапия</span></li>
-          <li><span class="text-hy">Անհատական խնամքի պլան</span><span class="text-en">Personalized care plan</span><span class="text-ru">Индивидуальный план ухода</span></li>
-        </ul>
-        <button class="btn" style="width:100%;text-align:center" onclick="openModal('modal-all-prices')"><span class="text-hy">Ամրագրել Հիմա</span><span class="text-en">Book Now</span><span class="text-ru">Записаться сейчас</span></button>
-      </div>
-      <div class="pkc">
-        <h3><span class="text-hy">Էքսկլյուզիվ Փաթեթ</span><span class="text-en">Exclusive Package</span><span class="text-ru">Эксклюзивный пакет</span></h3>
-        <div class="pr">150,000 <span style="font-size:1rem">AMD</span></div>
-        <ul>
-          <li><span class="text-hy">Լրիվ դեմքի ռեվիտալիզացիա</span><span class="text-en">Full face revitalization</span><span class="text-ru">Полная ревитализация лица</span></li>
-          <li><span class="text-hy">Լազերային թերապիա</span><span class="text-en">Laser therapy</span><span class="text-ru">Лазерная терапия</span></li>
-          <li><span class="text-hy">VIP սպասարկում</span><span class="text-en">VIP service</span><span class="text-ru">VIP-обслуживание</span></li>
-        </ul>
-        <button class="btn ghost" style="width:100%;text-align:center" onclick="openModal('modal-all-prices')"><span class="text-hy">Մանրամասն</span><span class="text-en">Details</span><span class="text-ru">Подробности</span></button>
-      </div>
-    </div>
-    
-    <div class="pl-cta">
-      <h3><span class="text-hy">Ցանկանո՞ւմ եք տեսնել բոլոր պրոցեդուրաներն ու գները մեկ ցանկում</span><span class="text-en">Want to see all procedures and prices in one list?</span><span class="text-ru">Хотите увидеть все процедуры и цены в одном списке?</span></h3>
-      <p><span class="text-hy">Սեղմեք ստորև՝ բոլոր ծառայությունների և դրանց մանրամասն գների ամբողջական ցանկը դիտելու համար:</span><span class="text-en">Click below to view the complete list of all services and their detailed prices.</span><span class="text-ru">Нажмите ниже, чтобы просмотреть полный список всех услуг и их подробные цены.</span></p>
-      <button class="btn btn-lg" onclick="openModal('modal-all-prices')">
-        <span class="text-hy">Բոլոր Ծառայությունները և Գները</span>
-        <span class="text-en">All Services and Prices</span>
-        <span class="text-ru">Все услуги и цены</span>
-      </button>
-    </div>
-  </div>
-</section>
-
-<section id="gallery" class="reveal">
-  <div class="wrap">
-    <h2 style="text-align:center"><span class="text-hy">Աշխատանքների Պատկերասրահ</span><span class="text-en">Portfolio Gallery</span><span class="text-ru">Галерея работ</span></h2>
-    <p class="lead" style="text-align:center"><span class="text-hy">Մեր կատարած աշխատանքների արդյունքները խոսում են ինքնին:</span><span class="text-en">The results of our work speak for themselves.</span><span class="text-ru">Результаты нашей работы говорят сами за себя.</span></p>
-    <div class="gal">
-      <button class="w2 t2"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80" alt="Gallery 1"></button>
-      <button><img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=600&q=80" alt="Gallery 2"></button>
-      <button><img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=600&q=80" alt="Gallery 4"></button>
-      <button class="t2"><img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=600&q=80" alt="Gallery 5"></button>
-      <button><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=80" alt="Gallery 6"></button>
-      <button class="w2"><img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=800&q=80" alt="Gallery 7"></button>
-      <button><img src="https://images.unsplash.com/photo-1552693673-1bf958298935?auto=format&fit=crop&w=600&q=80" alt="Gallery 8"></button>
-    </div>
-  </div>
-</section>
-
-<section class="reveal">
-  <div class="wrap rv">
-    <div class="review-container">
-      <div class="review-slide active">
-        <blockquote><span class="text-hy">"Այս կլինիկան ամբողջությամբ փոխեց իմ պատկերացումը գեղեցկության մասին: Արդյունքները գերազանցեցին բոլոր սպասելիքներս, իսկ սպասարկումը՝ անթերի:"</span><span class="text-en">"This clinic completely changed my perception of beauty. The results exceeded all my expectations, and the service was impeccable."</span><span class="text-ru">"Эта клиника полностью изменила мое представление о красоте. Результаты превзошли все ожидания, а обслуживание было безупречным."</span></blockquote>
-        <cite>— <span class="text-hy">Նարեկ Մ., մշտական հաճախորդ</span><span class="text-en">Narek M., regular client</span><span class="text-ru">Нарек М., постоянный клиент</span></cite>
-      </div>
-      <div class="review-slide">
-        <blockquote><span class="text-hy">"Շատ շնորհակալ եմ դոկտոր Սարգսյանին իր պրոֆեսիոնալիզմի և ուշադիր վերաբերմունքի համար: Իմ մաշկը երբեք այսքան լավ չի երևացել:"</span><span class="text-en">"I am very grateful to Dr. Sargsyan for her professionalism and attentive approach. My skin has never looked this good."</span><span class="text-ru">"Я очень благодарна доктору Саргсян за ее профессионализм и внимательное отношение. Моя кожа никогда не выглядела так хорошо."</span></blockquote>
-        <cite>— <span class="text-hy">Անի Կ., նոր հաճախորդ</span><span class="text-en">Ani K., new client</span><span class="text-ru">Ани К., новый клиент</span></cite>
-      </div>
-      <div class="review-slide">
-        <blockquote><span class="text-hy">"Հիանալի մթնոլորտ, ժամանակակից սարքավորումներ և իսկապես տեսանելի արդյունք առաջին իսկ այցելությունից հետո:"</span><span class="text-en">"Wonderful atmosphere, modern equipment, and truly visible results right after the first visit."</span><span class="text-ru">"Прекрасная атмосфера, современное оборудование и по-настоящему видимый результат уже после первого визита."</span></blockquote>
-        <cite>— <span class="text-hy">Լիլիթ Ս., VIP հաճախորդ</span><span class="text-en">Lilit S., VIP client</span><span class="text-ru">Лилит С., VIP-клиент</span></cite>
-      </div>
-    </div>
-    <div class="dots">
-      <button class="on" onclick="goToReview(0)" aria-label="Review 1"></button>
-      <button onclick="goToReview(1)" aria-label="Review 2"></button>
-      <button onclick="goToReview(2)" aria-label="Review 3"></button>
-    </div>
-  </div>
-</section>
-
-<section id="book" class="reveal">
-  <div class="book wrap">
-    <div class="grid">
-      <div>
-        <h2><span class="text-hy">Ամրագրել Այցելություն</span><span class="text-en">Book an Appointment</span><span class="text-ru">Записаться на прием</span></h2>
-        <p class="lead"><span class="text-hy">Լրացրեք ձևը, և մեր համակարգողը կկապնվի Ձեզ հետ՝ հարմար ժամանակը համաձայնեցնելու համար:</span><span class="text-en">Fill out the form, and our coordinator will contact you to arrange a convenient time.</span><span class="text-ru">Заполните форму, и наш координатор свяжется с вами для согласования удобного времени.</span></p>
-      </div>
-      <form id="bookForm" onsubmit="event.preventDefault();document.getElementById('bookOk').style.display='block';this.style.display='none';">
-        <input type="text" placeholder="Անուն Ազգանուն / Full Name" required>
-        <input type="tel" placeholder="+374 __ ______" required>
-        <select required>
-          <option value="" disabled selected><span class="text-hy">Ընտրել Ծառայություն</span><span class="text-en">Select Service</span><span class="text-ru">Выберите услугу</span></option>
-          <option><span class="text-hy">Դեմքի Էսթետիկա</span><span class="text-en">Facial Aesthetics</span><span class="text-ru">Эстетика лица</span></option>
-          <option><span class="text-hy">Մարմնի Ձևավորում</span><span class="text-en">Body Contouring</span><span class="text-ru">Коррекция фигуры</span></option>
-          <option><span class="text-hy">Մաշկի Երիտասարդացում</span><span class="text-en">Skin Rejuvenation</span><span class="text-ru">Омоложение кожи</span></option>
-        </select>
-        <input type="date" required>
-        <textarea rows="3" placeholder="Հաղորդագրություն (ըստ ցանկության) / Message (optional)"></textarea>
-        <button type="submit" class="btn"><span class="text-hy">Հաստատել Ամրագրումը</span><span class="text-en">Confirm Booking</span><span class="text-ru">Подтвердить запись</span></button>
-      </form>
-      <div class="ok" id="bookOk"><span class="text-hy">Շնորհակալություն: Ձեր հայտը ընդունված է:</span><span class="text-en">Thank you. Your request has been received.</span><span class="text-ru">Спасибо. Ваша заявка принята.</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="contact" class="reveal">
-  <div class="wrap visit">
-    <div class="map">
-      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3048.0!2d44.5!3d40.18!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDEwJzQ4LjAiTiA0NMKwMzAnMDAuMCJF!5e0!3m2!1sen!2s!4v1600000000000" allowfullscreen="" loading="lazy"></iframe>
-      <a href="https://maps.google.com" target="_blank" class="maplink">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-        <span class="text-hy">Բացել Քարտեզը</span><span class="text-en">Open Map</span><span class="text-ru">Открыть карту</span>
       </a>
+
+      <nav aria-label="Primary navigation" class="desktop-nav">
+        <a id="navStory" href="#story-block">Editorial</a>
+        <a id="navSlideshow" href="#slideshow">Slideshow</a>
+        <a id="navCelebrations" href="#celebrations">Celebrations</a>
+        <a id="navPackages" href="#packages">Packages</a>
+        <a id="navGallery" href="#gallery">Gallery</a>
+        <a id="navEstimator" href="#estimator">Estimator</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-wrap">
+          <label for="langSelect" class="sr-only">Language</label>
+          <select id="langSelect" aria-label="Choose language" class="lang-select">
+            <option value="hy">🇦🇲 Հայերեն</option>
+            <option value="en" selected>🇬🇧 English</option>
+            <option value="ru">🇷🇺 Русский</option>
+          </select>
+          <span class="lang-arrow" aria-hidden="true">▾</span>
+        </div>
+
+        <button type="button" data-open-booking class="btn-primary btn-pill header-book-desktop">
+          <span id="headerBookBtn">Book Consultation</span>
+        </button>
+
+        <button type="button" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle menu" class="mobile-menu-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
     </div>
-    <div class="vinfo">
-      <div class="vcard">
-        <div class="vicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-        <div>
-          <h3><span class="text-hy">Հասցե</span><span class="text-en">Address</span><span class="text-ru">Адрес</span></h3>
-          <p>Երևան, Հյուսիսային պողոտա 15<br>Yerevan, Northern Avenue 15</p>
+
+    <div id="mobileDrawer" class="hidden">
+      <div class="container">
+        <div class="mobile-nav-list">
+          <a id="mNavStory" href="#story-block" class="m-link">Editorial</a>
+          <a id="mNavSlideshow" href="#slideshow" class="m-link">Slideshow</a>
+          <a id="mNavCelebrations" href="#celebrations" class="m-link">Celebrations</a>
+          <a id="mNavPackages" href="#packages" class="m-link">Packages</a>
+          <a id="mNavGallery" href="#gallery" class="m-link">Gallery</a>
+          <a id="mNavEstimator" href="#estimator" class="m-link">Estimator</a>
+        </div>
+        <button type="button" data-open-booking class="btn-primary" style="width:100%;min-height:44px;">
+          <span id="mobileBookBtn">Book Consultation</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" style="flex:1;">
+    <!-- 1. INTRO HERO -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow-pill">
+            <span class="eyebrow-dot"></span>
+            <span id="heroBadge">Bespoke Event Architecture &amp; Production</span>
+          </span>
+
+          <h1 id="heroTitle" class="font-display hero-h1">
+            Timeless Celebrations Crafted with Quiet Grandeur
+          </h1>
+
+          <p id="heroSubtitle" class="hero-sub">
+            From intimate engagement proposals and christenings to grand weddings, milestone anniversaries, and executive galas, Atelier Vespera orchestrates every spatial, floral, lighting, and hospitality detail.
+          </p>
+
+          <div class="hero-cta-row">
+            <button type="button" data-open-booking class="btn-primary" style="min-height:46px;padding:0.65rem 1.4rem;">
+              <span id="heroCtaPrimary">Plan Your Event</span>
+            </button>
+            <a id="heroCtaSecondary" href="#slideshow" class="btn-secondary">
+              Explore Slideshow
+            </a>
+          </div>
+
+          <div id="heroStats" class="hero-stats"></div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <div class="hero-showcase-media">
+              <video
+                id="introVideo"
+                src="128905-742901848_medium.mp4"
+                autoplay
+                loop
+                muted
+                playsinline
+                preload="metadata"
+              ></video>
+              <canvas id="introFallbackCanvas" width="800" height="500" class="hidden"></canvas>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="vcard">
-        <div class="vicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
-        <div>
-          <h3><span class="text-hy">Հեռախոս</span><span class="text-en">Phone</span><span class="text-ru">Телефон</span></h3>
-          <p><a href="tel:+37410123456">+374 10 12 34 56</a><br><a href="tel:+37498123456">+374 98 12 34 56</a></p>
+    </section>
+
+    <!-- 2. PHOTO + TEXT EDITORIAL SPOTLIGHT -->
+    <section id="story-block" class="section-silk">
+      <div class="container spotlight-grid">
+        <div class="spotlight-photo-col">
+          <div class="spotlight-photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=950&q=80"
+              onerror="this.src='https://placehold.co/900x675/FAF7F2/6E2233?text=Atelier+Vespera+Styling'"
+              alt="Styled celebration reception table with candles and florals"
+            />
+          </div>
+        </div>
+
+        <div class="spotlight-text-col" style="display:flex;flex-direction:column;gap:0.85rem;min-width:0;">
+          <span id="storyTag" class="section-tag">Our Craft &amp; Approach</span>
+          <h2 id="storyTitle" class="font-display section-h2">Atmosphere Shaped Around Your Guests</h2>
+          <p id="storyBody1" style="margin:0;font-size:0.9375rem;line-height:1.68;color:var(--taupe);">
+            Every celebration begins with listening. Whether planning a quiet terrace proposal, a family christening lunch, a wedding reception, or an evening gala, we balance spatial proportion, warm lighting, and unhurried guest flow.
+          </p>
+          <p id="storyBody2" style="margin:0;font-size:0.9375rem;line-height:1.68;color:var(--taupe);">
+            Rather than overwhelming venues with excess, we focus on clear focal points, tactile textiles, and personal coordination so you can stay present throughout the day.
+          </p>
+          <div style="padding-top:0.35rem;">
+            <button type="button" data-open-booking class="btn-primary" style="min-height:44px;">
+              <span id="storyBookBtn">Book Personal Consultation</span>
+            </button>
+          </div>
         </div>
       </div>
-      <div class="vcard">
-        <div class="vicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
-        <div>
-          <h3><span class="text-hy">Աշխատանքային Ժամեր</span><span class="text-en">Working Hours</span><span class="text-ru">Часы работы</span></h3>
-          <p><span class="text-hy">Երկ - Շաբ</span><span class="text-en">Mon - Sat</span><span class="text-ru">Пн - Сб</span>: 10:00 - 20:00<br><span class="text-hy">Կիրակի</span><span class="text-en">Sunday</span><span class="text-ru">Воскресенье</span>: <span class="text-hy">Փակ է</span><span class="text-en">Closed</span><span class="text-ru">Закрыто</span></p>
+    </section>
+
+    <!-- 3. SLIDESHOW (3 MATCHING EVENT PHOTOS) -->
+    <section id="slideshow" class="section-white">
+      <div class="container">
+        <span id="slideTag" class="section-tag">Event Slideshow</span>
+        <h2 id="slideTitle" class="font-display section-h2">Three Signatures of Celebration</h2>
+        <p id="slideDesc" class="section-lead">
+          Cycle through three event moments—from candlelit receptions to intimate proposals and evening galas.
+        </p>
+
+        <div class="slideshow-shell">
+          <div class="slideshow-stage">
+            <img id="slideImage" src="" alt="" />
+            <span id="slideCounter" class="slide-counter">1 / 3</span>
+          </div>
+
+          <div class="slideshow-footer">
+            <div style="min-width:0;">
+              <h3 id="slideItemTitle" class="font-display" style="margin:0;font-size:1.4rem;font-weight:600;color:var(--charcoal);line-height:1.2;"></h3>
+              <p id="slideItemCaption" style="margin:0.25rem 0 0;font-size:0.8125rem;color:var(--taupe);line-height:1.45;"></p>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.65rem;">
+              <div id="slideDots" class="slide-dots" role="group" aria-label="Choose slideshow photo"></div>
+              <div class="slide-arrows">
+                <button type="button" id="prevSlideBtn" class="btn-secondary" style="min-height:36px;padding:0.35rem 0.75rem;font-size:0.75rem;">←</button>
+                <button type="button" id="nextSlideBtn" class="btn-secondary" style="min-height:36px;padding:0.35rem 0.75rem;font-size:0.75rem;">→</button>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
+    </section>
+
+    <!-- Celebration Types Section -->
+    <section id="celebrations" class="section-silk">
+      <div class="container">
+        <span id="celebTag" class="section-tag">Celebration Portfolio</span>
+        <h2 id="celebTitle" class="font-display section-h2">Signature Celebrations We Design</h2>
+        <p id="celebDesc" class="section-lead">
+          Tailored scenography, guest pacing, and hospitality for meaningful family milestones and refined gatherings.
+        </p>
+
+        <div id="celebrationsGrid" class="celeb-grid"></div>
+      </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="section-white">
+      <div class="container">
+        <span id="pkgTag" class="section-tag">Curated Collections</span>
+        <h2 id="pkgTitle" class="font-display section-h2">Planning &amp; Production Tiers</h2>
+        <p id="pkgSubtitle" class="section-lead">
+          Starting figures are approximate estimates and may change based on your guest count, venue scale, custom floral and lighting design, and production timeline.
+        </p>
+
+        <div id="packagesGrid" class="packages-grid"></div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section-silk">
+      <div class="container">
+        <div class="gallery-header">
+          <div style="min-width:0;">
+            <span id="galleryTag" class="section-tag">Visual Archive</span>
+            <h2 id="galleryTitle" class="font-display section-h2">Curated Event Scenes</h2>
+            <p id="galleryDesc" class="section-lead">
+              Filter by celebration type and click any scene to inspect styling details.
+            </p>
+          </div>
+
+          <div id="galleryFilterBar" class="filter-bar" role="group" aria-label="Filter gallery by celebration"></div>
+        </div>
+
+        <div id="galleryGrid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- Estimator Section -->
+    <section id="estimator" class="section-white">
+      <div class="container">
+        <span id="estTag" class="section-tag">Interactive Budget Guide</span>
+        <h2 id="estTitle" class="font-display section-h2">Event Investment Estimator</h2>
+        <p id="estDesc" class="section-lead">
+          Adjust your celebration type, package tier, guest count, and optional enhancements to preview an estimated range.
+        </p>
+
+        <div class="disclaimer-box">
+          <strong id="estDisclaimerStrong">Estimate Notice:</strong>
+          <span id="estDisclaimerText">
+            All figures shown are preliminary planning estimates only and are subject to change after venue walkthroughs, seasonal floral sourcing, custom fabrication, and final guest confirmation.
+          </span>
+        </div>
+
+        <div class="estimator-card" style="margin-top:1.25rem;">
+          <div class="est-left" style="display:flex;flex-direction:column;gap:1.1rem;">
+            <div class="form-grid-2">
+              <div>
+                <label id="estTypeLabel" for="estEventType" class="field-label">Celebration Type</label>
+                <select id="estEventType" class="field-select"></select>
+              </div>
+              <div>
+                <label id="estPkgLabel" for="estPackageTier" class="field-label">Service Tier</label>
+                <select id="estPackageTier" class="field-select"></select>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div>
+                <label id="estGuestsLabel" for="estGuests" class="field-label">Estimated Guests</label>
+                <input id="estGuests" type="number" min="10" max="600" step="10" value="90" class="field-input" />
+              </div>
+              <div>
+                <label id="estCurrencyLabel" for="estCurrency" class="field-label">Display Currency</label>
+                <select id="estCurrency" class="field-select">
+                  <option value="AMD" selected>AMD (֏)</option>
+                  <option value="USD">USD ($)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <span id="estAddonsLabel" class="field-label">Optional Enhancements</span>
+              <div id="estAddonsList" class="addons-grid"></div>
+            </div>
+          </div>
+
+          <div class="est-right">
+            <div class="est-summary-box">
+              <span id="estSummaryTag" class="section-tag">Estimated Range</span>
+              <div id="estTotalDisplay" class="font-display" style="font-size:2rem;font-weight:700;color:var(--burgundy);line-height:1.15;overflow-wrap:break-word;"></div>
+              <p id="estBreakdownNote" style="margin:0;font-size:0.78rem;line-height:1.5;color:var(--taupe);"></p>
+              <div style="border-top:1px solid var(--border-gold);padding-top:0.85rem;display:flex;flex-direction:column;gap:0.5rem;">
+                <button type="button" id="applyEstimateToInquiryBtn" class="btn-primary" style="width:100%;min-height:44px;">
+                  <span id="estApplyBtnLabel">Use Estimate in Consultation Request</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div style="min-width:0;">
+        <p class="font-display" style="margin:0;font-size:1.35rem;font-weight:600;color:var(--charcoal);">Atelier Vespera</p>
+        <p id="footerTagline" style="margin:0.35rem 0 0;color:var(--taupe);line-height:1.55;">
+          Bespoke event design, scenography, and hospitality production across Armenia and destination venues.
+        </p>
+      </div>
+      <div style="min-width:0;">
+        <p id="footerContactHeading" style="margin:0;font-weight:700;color:var(--charcoal);">Studio &amp; Inquiries</p>
+        <p id="footerLocation" style="margin:0.35rem 0 0;color:var(--taupe);line-height:1.55;">28 Sayat-Nova Ave, Yerevan · By Appointment</p>
+        <p style="margin:0.2rem 0 0;color:var(--burgundy);font-weight:600;">concierge@ateliervespera.am</p>
+      </div>
+      <div style="min-width:0;">
+        <p id="footerNoticeHeading" style="margin:0;font-weight:700;color:var(--charcoal);">Planning Note</p>
+        <p id="footerNoticeText" style="margin:0.35rem 0 0;color:var(--taupe);line-height:1.55;">
+          All package prices and calculator figures are approximate estimates and may vary after consultation.
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span id="footerCopyright">© 2026 Atelier Vespera. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <!-- Celebration Detail Modal -->
+  <div id="celebModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="celebModalTitle">
+    <div class="modal-card sm">
+      <div class="modal-head">
+        <div style="min-width:0;">
+          <span id="celebModalTag" class="section-tag">Celebration Profile</span>
+          <h3 id="celebModalTitle" class="font-display" style="margin:0.2rem 0 0;font-size:1.5rem;font-weight:600;color:var(--charcoal);line-height:1.2;"></h3>
+        </div>
+        <button type="button" id="closeCelebModalBtn" class="close-btn" aria-label="Close modal">✕</button>
+      </div>
+      <p id="celebModalDesc" style="margin:0;font-size:0.875rem;line-height:1.65;color:var(--taupe);"></p>
+      <div style="display:flex;justify-content:flex-end;gap:0.65rem;padding-top:0.25rem;">
+        <button type="button" id="celebModalBookBtn" class="btn-primary">
+          <span id="celebModalBookLabel">Request This Celebration</span>
+        </button>
+      </div>
     </div>
   </div>
-</section>
 
-<footer>
-  <b>Lumière</b>
-  <span><span class="text-hy">Էսթետիկ և Խնամքի Կենտրոն</span><span class="text-en">Aesthetic & Care Center</span><span class="text-ru">Эстетический центр</span></span>
-  <div class="soc">
-    <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg> Instagram</a>
-    <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg> Facebook</a>
-    <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg> WhatsApp</a>
-  </div>
-  <div class="fl">
-    <a href="#about"><span class="text-hy">Մեր Մասին</span><span class="text-en">About</span><span class="text-ru">О нас</span></a>
-    <a href="#services"><span class="text-hy">Ծառայություններ</span><span class="text-en">Services</span><span class="text-ru">Услуги</span></a>
-    <a href="#contact"><span class="text-hy">Կապ</span><span class="text-en">Contact</span><span class="text-ru">Контакты</span></a>
-  </div>
-  <small>© 2026 Lumière Aesthetic & Care Center. <span class="text-hy">Բոլոր իրավունքները պաշտպանված են:</span><span class="text-en">All rights reserved.</span><span class="text-ru">Все права защищены.</span></small>
-</footer>
-
-<a href="https://wa.me/37498123456" class="wa" aria-label="WhatsApp" target="_blank">
-  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-</a>
-
-<!-- ===== MODALS ===== -->
-<!-- Modal 1: Facial Aesthetics -->
-<div class="modal" id="modal1">
-  <div class="pane">
-    <button class="x" onclick="closeModal('modal1')">✕</button>
-    <div class="side">
-      <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=600&q=80" alt="Facial Aesthetics">
-      <div class="cap">
-        <h3><span class="text-hy">Դեմքի Էսթետիկա</span><span class="text-en">Facial Aesthetics</span><span class="text-ru">Эстетика лица</span></h3>
-        <p><span class="text-hy">Բարձրագույն որակի ներարկային և ապարատային խնամք:</span><span class="text-en">Premium injectable and device-based care.</span><span class="text-ru">Премиальный инъекционный и аппаратный уход.</span></p>
+  <!-- Gallery Lightbox Modal -->
+  <div id="galleryModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="galleryModalTitle">
+    <div class="modal-card lg">
+      <div class="modal-head">
+        <div style="min-width:0;">
+          <span id="galleryModalCategory" class="section-tag"></span>
+          <h3 id="galleryModalTitle" class="font-display" style="margin:0.2rem 0 0;font-size:1.45rem;font-weight:600;color:var(--charcoal);line-height:1.2;"></h3>
+        </div>
+        <button type="button" id="closeGalleryModalBtn" class="close-btn" aria-label="Close preview">✕</button>
       </div>
-    </div>
-    <div class="body">
-      <h4 class="pl-h"><span class="text-hy">Ներառված Տարբերակները</span><span class="text-en">Included Options</span><span class="text-ru">Включенные варианты</span></h4>
-      <div class="item">
-        <div><b><span class="text-hy">Բոտոքս (1 գոտի)</span><span class="text-en">Botox (1 area)</span><span class="text-ru">Ботокс (1 зона)</span></b><small><span class="text-hy">Ճակատ կամ աչքի շրջան</span><span class="text-en">Forehead or eye area</span><span class="text-ru">Лоб или область глаз</span></small></div>
-        <div class="pr">45,000 AMD</div>
+      <div style="border-radius:1rem;overflow:hidden;border:1px solid var(--border-gold);aspect-ratio:16/10;background:var(--silk);">
+        <img id="galleryModalImg" src="" alt="" style="width:100%;height:100%;object-fit:cover;display:block;" />
       </div>
-      <div class="item">
-        <div><b><span class="text-hy">Հիալուրոնաթթվի Ֆիլեր (1 մլ)</span><span class="text-en">Hyaluronic Filler (1 ml)</span><span class="text-ru">Филлер ГК (1 мл)</span></b><small><span class="text-hy">Շուրթեր կամ այտոսկրներ</span><span class="text-en">Lips or cheekbones</span><span class="text-ru">Губы или скулы</span></small></div>
-        <div class="pr">90,000 AMD</div>
+      <p id="galleryModalCaption" style="margin:0;font-size:0.875rem;line-height:1.6;color:var(--taupe);"></p>
+      <div style="display:flex;justify-content:flex-end;gap:0.65rem;padding-top:0.25rem;">
+        <button type="button" id="galleryModalBookBtn" class="btn-primary">
+          <span id="galleryModalBookLabel">Inquire About This Style</span>
+        </button>
       </div>
-      <div class="item">
-        <div><b><span class="text-hy">Մեզոթերապիա</span><span class="text-en">Mesotherapy</span><span class="text-ru">Мезотерапия</span></b><small><span class="text-hy">Վիտամինային կոկտեյլներ</span><span class="text-en">Vitamin cocktails</span><span class="text-ru">Витаминные коктейли</span></small></div>
-        <div class="pr">35,000 AMD</div>
-      </div>
-      <a href="#book" class="btn" style="margin-top:24px;width:100%;text-align:center" onclick="closeModal('modal1')"><span class="text-hy">Ամրագրել Այս Ծառայությունը</span><span class="text-en">Book This Service</span><span class="text-ru">Записаться на эту услугу</span></a>
     </div>
   </div>
-</div>
 
-<!-- Modal 2: Body Contouring -->
-<div class="modal" id="modal2">
-  <div class="pane">
-    <button class="x" onclick="closeModal('modal2')">✕</button>
-    <div class="side">
-      <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=600&q=80" alt="Body Contouring">
-      <div class="cap">
-        <h3><span class="text-hy">Մարմնի Ձևավորում</span><span class="text-en">Body Contouring</span><span class="text-ru">Коррекция фигуры</span></h3>
-        <p><span class="text-hy">Անվտանգ և արդյունավետ ոչ վիրահատական մեթոդներ:</span><span class="text-en">Safe and effective non-surgical methods.</span><span class="text-ru">Безопасные и эффективные нехирургические методы.</span></p>
+  <!-- Consultation Booking Modal -->
+  <div id="bookingModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="modal-card sm">
+      <div class="modal-head">
+        <div style="min-width:0;">
+          <span id="bookingModalTag" class="section-tag">Private Consultation</span>
+          <h3 id="bookingModalTitle" class="font-display" style="margin:0.2rem 0 0;font-size:1.5rem;font-weight:600;color:var(--charcoal);line-height:1.2;">Book a Discovery Call</h3>
+        </div>
+        <button type="button" id="closeBookingModalBtn" class="close-btn" aria-label="Close booking form">✕</button>
       </div>
-    </div>
-    <div class="body">
-      <h4 class="pl-h"><span class="text-hy">Ներառված Տարբերակները</span><span class="text-en">Included Options</span><span class="text-ru">Включенные варианты</span></h4>
-      <div class="item">
-        <div><b><span class="text-hy">LPG Մերսում (1 սեանս)</span><span class="text-en">LPG Massage (1 session)</span><span class="text-ru">LPG-массаж (1 сеанс)</span></b><small><span class="text-hy">Ավշահոսության բարելավում</span><span class="text-en">Lymphatic drainage</span><span class="text-ru">Лимфодренаж</span></small></div>
-        <div class="pr">25,000 AMD</div>
-      </div>
-      <div class="item">
-        <div><b><span class="text-hy">Կավիտացիա (1 գոտի)</span><span class="text-en">Cavitation (1 area)</span><span class="text-ru">Кавитация (1 зона)</span></b><small><span class="text-hy">Ճարպային բջիջների նվազեցում</span><span class="text-en">Fat cell reduction</span><span class="text-ru">Уменьшение жировых клеток</span></small></div>
-        <div class="pr">30,000 AMD</div>
-      </div>
-      <div class="item">
-        <div><b><span class="text-hy">Ռադիոհաճախականային թերապիա</span><span class="text-en">RF Therapy</span><span class="text-ru">RF-терапия</span></b><small><span class="text-hy">Մաշկի ձգում և պնդացում</span><span class="text-en">Skin tightening</span><span class="text-ru">Подтяжка и уплотнение кожи</span></small></div>
-        <div class="pr">40,000 AMD</div>
-      </div>
-      <a href="#book" class="btn" style="margin-top:24px;width:100%;text-align:center" onclick="closeModal('modal2')"><span class="text-hy">Ամրագրել Այս Ծառայությունը</span><span class="text-en">Book This Service</span><span class="text-ru">Записаться на эту услугу</span></a>
-    </div>
-  </div>
-</div>
 
-<!-- Modal 3: Skin Rejuvenation -->
-<div class="modal" id="modal3">
-  <div class="pane">
-    <button class="x" onclick="closeModal('modal3')">✕</button>
-    <div class="side">
-      <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=600&q=80" alt="Skin Rejuvenation">
-      <div class="cap">
-        <h3><span class="text-hy">Մաշկի Երիտասարդացում</span><span class="text-en">Skin Rejuvenation</span><span class="text-ru">Омоложение кожи</span></h3>
-        <p><span class="text-hy">Բնական փայլի և երիտասարդության վերականգնում:</span><span class="text-en">Restoring natural glow and youthfulness.</span><span class="text-ru">Восстановление естественного сияния и молодости.</span></p>
-      </div>
-    </div>
-    <div class="body">
-      <h4 class="pl-h"><span class="text-hy">Ներառված Տարբերակները</span><span class="text-en">Included Options</span><span class="text-ru">Включенные варианты</span></h4>
-      <div class="item">
-        <div><b><span class="text-hy">PRP Թերապիա</span><span class="text-en">PRP Therapy</span><span class="text-ru">PRP-терапия</span></b><small><span class="text-hy">Սեփական պլազմայով բուժում</span><span class="text-en">Own plasma treatment</span><span class="text-ru">Лечение собственной плазмой</span></small></div>
-        <div class="pr">55,000 AMD</div>
-      </div>
-      <div class="item">
-        <div><b><span class="text-hy">Քիմիական Պիլինգ</span><span class="text-en">Chemical Peel</span><span class="text-ru">Химический пилинг</span></b><small><span class="text-hy">Մաշկի թարմացում և գունակների հեռացում</span><span class="text-en">Skin renewal and pigmentation removal</span><span class="text-ru">Обновление кожи и удаление пигментации</span></small></div>
-        <div class="pr">40,000 AMD</div>
-      </div>
-      <div class="item">
-        <div><b><span class="text-hy">Լազերային Ռեսուրֆեյսինգ</span><span class="text-en">Laser Resurfacing</span><span class="text-ru">Лазерный ресурфейсинг</span></b><small><span class="text-hy">Հետքերի և կնճիռների հարթեցում</span><span class="text-en">Smoothing scars and wrinkles</span><span class="text-ru">Разглаживание шрамов и морщин</span></small></div>
-        <div class="pr">70,000 AMD</div>
-      </div>
-      <a href="#book" class="btn" style="margin-top:24px;width:100%;text-align:center" onclick="closeModal('modal3')"><span class="text-hy">Ամրագրել Այս Ծառայությունը</span><span class="text-en">Book This Service</span><span class="text-ru">Записаться на эту услугу</span></a>
+      <form id="bookingForm" style="display:flex;flex-direction:column;gap:0.85rem;">
+        <div>
+          <label id="bookNameLabel" for="bookName" class="field-label">Your Name</label>
+          <input id="bookName" type="text" required placeholder="Ani Hakobyan" class="field-input" />
+        </div>
+
+        <div class="form-grid-2">
+          <div>
+            <label id="bookPhoneLabel" for="bookPhone" class="field-label">Phone or Telegram</label>
+            <input id="bookPhone" type="text" required placeholder="+374 91 000 000" class="field-input" />
+          </div>
+          <div>
+            <label id="bookDateLabel" for="bookDate" class="field-label">Target Month / Date</label>
+            <input id="bookDate" type="text" placeholder="September 2027" class="field-input" />
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div>
+            <label id="bookEventLabel" for="bookEventType" class="field-label">Celebration Type</label>
+            <select id="bookEventType" class="field-select"></select>
+          </div>
+          <div>
+            <label id="bookTierLabel" for="bookTier" class="field-label">Preferred Tier</label>
+            <select id="bookTier" class="field-select"></select>
+          </div>
+        </div>
+
+        <div>
+          <label id="bookNotesLabel" for="bookNotes" class="field-label">Notes &amp; Estimate Reference</label>
+          <textarea id="bookNotes" rows="3" placeholder="Share guest count, venue ideas, or vision..." class="field-textarea"></textarea>
+        </div>
+
+        <div id="bookingConfirmation" class="hidden" style="border-radius:0.85rem;background:var(--silk);border:1px solid var(--border-gold);padding:0.85rem;font-size:0.8125rem;line-height:1.5;color:var(--burgundy);font-weight:600;"></div>
+
+        <button type="submit" id="bookingSubmitBtn" class="btn-primary" style="width:100%;min-height:44px;">
+          Send Consultation Request
+        </button>
+      </form>
     </div>
   </div>
-</div>
 
-<!-- Modal All Prices -->
-<div class="modal" id="modal-all-prices">
-  <div class="pane">
-    <button class="x" onclick="closeModal('modal-all-prices')">✕</button>
-    <div class="side">
-      <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=600&q=80" alt="Price List">
-      <div class="cap">
-        <h3><span class="text-hy">Գների Ցանկ</span><span class="text-en">Price List</span><span class="text-ru">Прайс-лист</span></h3>
-        <p><span class="text-hy">Թափանցիկ գնագոյացում առանց թաքնված վճարների:</span><span class="text-en">Transparent pricing with no hidden fees.</span><span class="text-ru">Прозрачное ценообразование без скрытых платежей.</span></p>
-      </div>
-    </div>
-    <div class="body">
-      <h4 class="pl-h"><span class="text-hy">Դեմքի Էսթետիկա</span><span class="text-en">Facial Aesthetics</span><span class="text-ru">Эстетика лица</span></h4>
-      <div class="item"><div><b><span class="text-hy">Բոտոքս (1 գոտի)</span><span class="text-en">Botox (1 area)</span><span class="text-ru">Ботокс (1 зона)</span></b></div><div class="pr">45,000 AMD</div></div>
-      <div class="item"><div><b><span class="text-hy">Հիալուրոնաթթվի Ֆիլեր (1 մլ)</span><span class="text-en">Hyaluronic Filler (1 ml)</span><span class="text-ru">Филлер ГК (1 мл)</span></b></div><div class="pr">90,000 AMD</div></div>
-      
-      <h4 class="pl-h"><span class="text-hy">Մաշկի Երիտասարդացում</span><span class="text-en">Skin Rejuvenation</span><span class="text-ru">Омоложение кожи</span></h4>
-      <div class="item"><div><b><span class="text-hy">Մեզոթերապիա</span><span class="text-en">Mesotherapy</span><span class="text-ru">Мезотерапия</span></b></div><div class="pr">35,000 AMD</div></div>
-      <div class="item"><div><b><span class="text-hy">PRP Թերապիա</span><span class="text-en">PRP Therapy</span><span class="text-ru">PRP-терапия</span></b></div><div class="pr">55,000 AMD</div></div>
-      <div class="item"><div><b><span class="text-hy">Քիմիական Պիլինգ</span><span class="text-en">Chemical Peel</span><span class="text-ru">Химический пилинг</span></b></div><div class="pr">40,000 AMD</div></div>
-
-      <h4 class="pl-h"><span class="text-hy">Մարմնի Ձևավորում</span><span class="text-en">Body Contouring</span><span class="text-ru">Коррекция фигуры</span></h4>
-      <div class="item"><div><b><span class="text-hy">LPG Մերսում (1 սեանս)</span><span class="text-en">LPG Massage (1 session)</span><span class="text-ru">LPG-массаж (1 сеанс)</span></b></div><div class="pr">25,000 AMD</div></div>
-      <div class="item"><div><b><span class="text-hy">Կավիտացիա (1 գոտի)</span><span class="text-en">Cavitation (1 area)</span><span class="text-ru">Кавитация (1 зона)</span></b></div><div class="pr">30,000 AMD</div></div>
-
-      <a href="#book" class="btn" style="margin-top:24px;width:100%;text-align:center" onclick="closeModal('modal-all-prices')"><span class="text-hy">Ամրագրել Այցելություն</span><span class="text-en">Book Appointment</span><span class="text-ru">Записаться на прием</span></a>
-    </div>
-  </div>
-</div>
-
-</div>
-
-<script>
-// Language Dropdown Switcher
-const langDropdown = document.getElementById('langDropdown');
-const langToggle = document.getElementById('langToggle');
-const currentLangSpan = document.getElementById('currentLang');
-
-langToggle.addEventListener('click', (e) => {
-  e.stopPropagation();
-  langDropdown.classList.toggle('open');
-});
-
-document.querySelectorAll('.lang-list button').forEach(btn => {
-  btn.addEventListener('click', () => {
-    document.querySelectorAll('.lang-list button').forEach(b => b.classList.remove('on'));
-    btn.classList.add('on');
-    currentLangSpan.textContent = btn.dataset.lang.toUpperCase();
-    document.documentElement.lang = btn.dataset.lang;
-    langDropdown.classList.remove('open');
-  });
-});
-
-document.addEventListener('click', (e) => {
-  if (!langDropdown.contains(e.target)) {
-    langDropdown.classList.remove('open');
-  }
-});
-
-// Theme Toggle
-const themeBtn = document.getElementById('theme');
-themeBtn.addEventListener('click', () => {
-  const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-  document.documentElement.setAttribute('data-theme', isDark ? 'light' : 'dark');
-});
-
-// Mobile Menu
-const burger = document.getElementById('burger');
-const mnav = document.getElementById('mnav');
-burger.addEventListener('click', () => {
-  burger.classList.toggle('open');
-  mnav.classList.toggle('open');
-  burger.setAttribute('aria-expanded', mnav.classList.contains('open'));
-});
-mnav.querySelectorAll('a').forEach(a => {
-  a.addEventListener('click', () => {
-    burger.classList.remove('open');
-    mnav.classList.remove('open');
-  });
-});
-
-// Hero Slideshow
-const slides = document.querySelectorAll('.slide');
-const dots = document.getElementById('hsd');
-const count = document.getElementById('hsc');
-let current = 0;
-
-slides.forEach((_, i) => {
-  const dot = document.createElement('button');
-  dot.setAttribute('aria-label', `Slide ${i + 1}`);
-  if (i === 0) dot.classList.add('on');
-  dot.addEventListener('click', () => goTo(i));
-  dots.appendChild(dot);
-});
-
-function goTo(n) {
-  slides[current].classList.remove('on');
-  dots.children[current].classList.remove('on');
-  current = (n + slides.length) % slides.length;
-  slides[current].classList.add('on');
-  dots.children[current].classList.add('on');
-  count.textContent = `${current + 1} / ${slides.length}`;
-}
-
-document.getElementById('hsp').addEventListener('click', () => goTo(current - 1));
-document.getElementById('hsn').addEventListener('click', () => goTo(current + 1));
-setInterval(() => goTo(current + 1), 6000);
-goTo(0);
-
-// Stats Counter
-const stats = document.querySelectorAll('.stats b');
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      const target = +entry.target.dataset.n;
-      let count = 0;
-      const inc = target / 50;
-      const timer = setInterval(() => {
-        count += inc;
-        if (count >= target) {
-          entry.target.textContent = target.toLocaleString() + (target === 98 ? '%' : '+');
-          clearInterval(timer);
-        } else {
-          entry.target.textContent = Math.floor(count).toLocaleString();
+  <script>
+    const SLIDESHOW_PHOTOS = [
+      {
+        url: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80',
+        fallback: 'https://placehold.co/1200x675/FAF7F2/6E2233?text=Candlelit+Reception',
+        titles: {
+          en: 'Candlelit Reception Architecture',
+          hy: 'Մոմերի Լույսով Ընդունելություն',
+          ru: 'Вечерний Приём при Свечах'
+        },
+        captions: {
+          en: 'Layered taper candlelight, architectural florals, and balanced seating flow.',
+          hy: 'Ջերմ մոմալույս, ծաղկային ձևավորում և հյուրերի հարմարավետ դասավորություն։',
+          ru: 'Тёплый свет свечей, цветочная архитектура и продуманная рассадка гостей.'
         }
-      }, 30);
-      observer.unobserve(entry.target);
+      },
+      {
+        url: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=80',
+        fallback: 'https://placehold.co/1200x675/FAF7F2/6E2233?text=Intimate+Proposal+%26+Milestones',
+        titles: {
+          en: 'Intimate Proposals & Family Milestones',
+          hy: 'Առաջարկներ և Ընտանեկան Տոներ',
+          ru: 'Предложения и Семейные Торжества'
+        },
+        captions: {
+          en: 'Private scenic setups and christening gatherings with calm, personal pacing.',
+          hy: 'Առանձնացված միջավայրեր և կնունքի տոներ՝ հանգիստ ու ջերմ մթնոլորտով։',
+          ru: 'Камерные сценарии для предложения и крестин с бережным ритмом вечера.'
+        }
+      },
+      {
+        url: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1200&q=80',
+        fallback: 'https://placehold.co/1200x675/FAF7F2/6E2233?text=Evening+Gala+%26+Dining',
+        titles: {
+          en: 'Evening Galas & Long-Table Dining',
+          hy: 'Երեկոյան Գալա և Տոնական Ընթրիք',
+          ru: 'Гала-Вечера и Торжественный Ужин'
+        },
+        captions: {
+          en: 'Refined table linens, ambient lighting, and seamless evening hospitality.',
+          hy: 'Որակյալ գործվածքներ, նուրբ լուսավորություն և բարձրակարգ սպասարկում։',
+          ru: 'Изысканный текстиль, атмосферный свет и безупречный сервис.'
+        }
+      }
+    ];
+
+    const GALLERY_ITEMS = [
+      {
+        category: 'weddings',
+        url: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80',
+        titles: { en: 'Courtyard Candlelight Wedding', hy: 'Բակային Մոմերով Հարսանիք', ru: 'Свадьба во Дворе при Свечах' },
+        captions: { en: 'Warm evening illumination and classic white florals.', hy: 'Ջերմ երեկոյան լուսավորություն և սպիտակ ծաղկային ձևավորում։', ru: 'Мягкий вечерний свет и белая флористика.' }
+      },
+      {
+        category: 'proposals',
+        url: 'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=80',
+        titles: { en: 'Golden Hour Proposal Setting', hy: 'Մայրամուտի Առաջարկի Ձևավորում', ru: 'Постановка Предложения на Закате' },
+        captions: { en: 'Intimate floral arch and quiet sunset styling.', hy: 'Առանձնացված ծաղկային կամար և մայրամուտի ջերմ միջավայր։', ru: 'Камерная цветочная арка и закатный свет.' }
+      },
+      {
+        category: 'christenings',
+        url: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80',
+        titles: { en: 'Daylight Christening Table', hy: 'Ցերեկային Կնունքի Սեղան', ru: 'Дневной Стол на Крестины' },
+        captions: { en: 'Soft ivory linens, ceramics, and organic botanicals.', hy: 'Նուրբ սփռոցներ, կերամիկա և բնական կանաչեղեն։', ru: 'Светлый текстиль, керамика и живая зелень.' }
+      },
+      {
+        category: 'anniversaries',
+        url: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=80',
+        titles: { en: 'Milestone Anniversary Dinner', hy: 'Հոբելյանական Ընթրիք', ru: 'Юбилейный Вечер' },
+        captions: { en: 'Long-table family celebration with curated lighting.', hy: 'Ընտանեկան տոնական ընթրիք՝ մտածված լուսավորությամբ։', ru: 'Семейный ужин за длинным столом с мягким светом.' }
+      },
+      {
+        category: 'galas',
+        url: 'https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=900&q=80',
+        titles: { en: 'Evening Gala Lounge & Stage', hy: 'Երեկոյան Գալա Սրահ', ru: 'Вечерний Гала-Зал и Сцена' },
+        captions: { en: 'Structured guest flow, warm accents, and hospitality direction.', hy: 'Հստակ կազմակերպված հոսք, նրբաճաշակ շեշտադրումներ և համակարգում։', ru: 'Продуманная логистика гостей и вечерняя атмосфера.' }
+      },
+      {
+        category: 'weddings',
+        url: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80',
+        titles: { en: 'Garden Ceremony Aisle', hy: 'Այգու Արարողության Միջանցք', ru: 'Церемония в Саду' },
+        captions: { en: 'Balanced floral framing along a serene outdoor path.', hy: 'Հավասարակշռված ծաղկային շրջանակ՝ հանգիստ բացօթյա միջավայրում։', ru: 'Гармоничное оформление дорожки в саду.' }
+      }
+    ];
+
+    const TRANSLATIONS = {
+      en: {
+        pageTitle: 'Atelier Vespera — Luxury Event Design & Production',
+        brandSub: 'Event Design & Production · Yerevan',
+        navStory: 'Editorial',
+        navSlideshow: 'Slideshow',
+        navCelebrations: 'Celebrations',
+        navPackages: 'Packages',
+        navGallery: 'Gallery',
+        navEstimator: 'Estimator',
+        headerBookBtn: 'Book Consultation',
+        mobileBookBtn: 'Book Consultation',
+        heroBadge: 'Bespoke Event Architecture & Production',
+        heroTitle: 'Timeless Celebrations Crafted with Quiet Grandeur',
+        heroSubtitle: 'From intimate engagement proposals and christenings to grand weddings, milestone anniversaries, and executive galas, Atelier Vespera orchestrates every spatial, floral, lighting, and hospitality detail.',
+        heroCtaPrimary: 'Plan Your Event',
+        heroCtaSecondary: 'Explore Slideshow',
+        heroStats: [
+          { num: '180+', lbl: 'Curated Events' },
+          { num: '5', lbl: 'Signature Formats' },
+          { num: '3', lbl: 'Production Tiers' }
+        ],
+        storyTag: 'Our Craft & Approach',
+        storyTitle: 'Atmosphere Shaped Around Your Guests',
+        storyBody1: 'Every celebration begins with listening. Whether planning a quiet terrace proposal, a family christening lunch, a wedding reception, or an evening gala, we balance spatial proportion, warm lighting, and unhurried guest flow.',
+        storyBody2: 'Rather than overwhelming venues with excess, we focus on clear focal points, tactile textiles, and personal coordination so you can stay present throughout the day.',
+        storyBookBtn: 'Book Personal Consultation',
+        slideTag: 'Event Slideshow',
+        slideTitle: 'Three Signatures of Celebration',
+        slideDesc: 'Cycle through three event moments—from candlelit receptions to intimate proposals and evening galas.',
+        slideDotLabels: ['Reception', 'Proposal', 'Gala'],
+        celebTag: 'Celebration Portfolio',
+        celebTitle: 'Signature Celebrations We Design',
+        celebDesc: 'Tailored scenography, guest pacing, and hospitality for meaningful family milestones and refined gatherings.',
+        celebrations: [
+          { id: 'weddings', title: 'Weddings', tag: 'Full Celebration', desc: 'Ceremony framing, reception tablescapes, lighting direction, and full-day run-of-show coordination.' },
+          { id: 'proposals', title: 'Engagement Proposals', tag: 'Intimate Moment', desc: 'Private, thoughtfully timed setups with florals, candlelight, and discreet on-site timing.' },
+          { id: 'christenings', title: 'Christenings', tag: 'Family Milestone', desc: 'Warm, welcoming styling for sacred ceremonies and unhurried family luncheons or dinners.' },
+          { id: 'anniversaries', title: 'Anniversaries', tag: 'Milestone Gathering', desc: 'Personal tributes, layered dining aesthetics, and effortless hospitality for multi-generational guests.' },
+          { id: 'galas', title: 'Evening Galas', tag: 'Refined Production', desc: 'Cohesive stage, lounge, and dining scenography with disciplined production management.' }
+        ],
+        pkgTag: 'Curated Collections',
+        pkgTitle: 'Planning & Production Tiers',
+        pkgSubtitle: 'Starting figures are approximate estimates and may change based on your guest count, venue scale, custom floral and lighting design, and production timeline.',
+        packages: [
+          {
+            id: 'essence',
+            name: 'Essence',
+            badge: 'Intimate & Focused',
+            estLabel: 'Est. from 1,800,000 ֏ (~$4,600)',
+            baseAmd: 1800000,
+            desc: 'Ideal for proposals, christenings, or focused gatherings seeking cohesive styling and key-moment coordination.',
+            features: ['Concept & moodboard direction', 'Core floral & candle styling', 'Vendor timeline alignment', 'On-site setup supervision']
+          },
+          {
+            id: 'signature',
+            name: 'Signature',
+            badge: 'Most Requested',
+            featured: true,
+            estLabel: 'Est. from 4,200,000 ֏ (~$10,800)',
+            baseAmd: 4200000,
+            desc: 'Complete design and planning for weddings and milestone celebrations with multi-zone scenography.',
+            features: ['Full spatial & floral design', 'Lighting & tablescape curation', 'Vendor sourcing & budget tracking', 'Full event-day management team']
+          },
+          {
+            id: 'vespera-grand',
+            name: 'Vespera Grand',
+            badge: 'Bespoke Production',
+            estLabel: 'Est. from 8,500,000 ֏ (~$21,800)',
+            baseAmd: 8500000,
+            desc: 'End-to-end architectural production for large weddings and galas with custom builds and multi-day logistics.',
+            features: ['Bespoke structures & custom florals', 'Multi-day itinerary & guest concierge', 'Technical lighting & sound direction', 'Senior producers on site']
+          }
+        ],
+        pkgCta: 'Select Tier',
+        galleryTag: 'Visual Archive',
+        galleryTitle: 'Curated Event Scenes',
+        galleryDesc: 'Filter by celebration type and click any scene to inspect styling details.',
+        galleryFilters: {
+          all: 'All Scenes',
+          weddings: 'Weddings',
+          proposals: 'Proposals',
+          christenings: 'Christenings',
+          anniversaries: 'Anniversaries',
+          galas: 'Galas'
+        },
+        estTag: 'Interactive Budget Guide',
+        estTitle: 'Event Investment Estimator',
+        estDesc: 'Adjust your celebration type, package tier, guest count, and optional enhancements to preview an estimated range.',
+        estDisclaimerStrong: 'Estimate Notice:',
+        estDisclaimerText: 'All figures shown are preliminary planning estimates only and are subject to change after venue walkthroughs, seasonal floral sourcing, custom fabrication, and final guest confirmation.',
+        estTypeLabel: 'Celebration Type',
+        estPkgLabel: 'Service Tier',
+        estGuestsLabel: 'Estimated Guests',
+        estCurrencyLabel: 'Display Currency',
+        estAddonsLabel: 'Optional Enhancements',
+        addons: [
+          { id: 'floral', label: 'Expanded Floral & Arch Styling (+650,000 ֏)', amd: 650000 },
+          { id: 'lighting', label: 'Architectural Candle & Uplighting (+480,000 ֏)', amd: 480000 },
+          { id: 'concierge', label: 'Guest Concierge & Seating Direction (+350,000 ֏)', amd: 350000 },
+          { id: 'afterparty', label: 'Late-Evening Lounge Styling (+520,000 ֏)', amd: 520000 }
+        ],
+        estSummaryTag: 'Estimated Range',
+        estBreakdownPrefix: 'Approximate range for',
+        estGuestsSuffix: 'guests (subject to final scope & venue quote).',
+        estApplyBtnLabel: 'Use Estimate in Consultation Request',
+        footerTagline: 'Bespoke event design, scenography, and hospitality production across Armenia and destination venues.',
+        footerContactHeading: 'Studio & Inquiries',
+        footerLocation: '28 Sayat-Nova Ave, Yerevan · By Appointment',
+        footerNoticeHeading: 'Planning Note',
+        footerNoticeText: 'All package prices and calculator figures are approximate estimates and may vary after consultation.',
+        footerCopyright: '© 2026 Atelier Vespera. All rights reserved.',
+        celebModalTag: 'Celebration Profile',
+        celebModalBookLabel: 'Request This Celebration',
+        galleryModalBookLabel: 'Inquire About This Style',
+        bookingModalTag: 'Private Consultation',
+        bookingModalTitle: 'Book a Discovery Call',
+        bookNameLabel: 'Your Name',
+        bookNamePlaceholder: 'Ani Hakobyan',
+        bookPhoneLabel: 'Phone or Telegram',
+        bookPhonePlaceholder: '+374 91 000 000',
+        bookDateLabel: 'Target Month / Date',
+        bookDatePlaceholder: 'September 2027',
+        bookEventLabel: 'Celebration Type',
+        bookTierLabel: 'Preferred Tier',
+        bookNotesLabel: 'Notes & Estimate Reference',
+        bookNotesPlaceholder: 'Share guest count, venue ideas, or vision...',
+        bookingSubmitBtn: 'Send Consultation Request',
+        bookingConfirmedMsg: 'Thank you. Your consultation request has been prepared for our concierge team.'
+      },
+
+      hy: {
+        pageTitle: 'Atelier Vespera — Միջոցառումների Դիզայն և Պրոդաքշն',
+        brandSub: 'Միջոցառումների Դիզայն · Երևան',
+        navStory: 'Մոտեցում',
+        navSlideshow: 'Սլայդշոու',
+        navCelebrations: 'Տոներ',
+        navPackages: 'Փաթեթներ',
+        navGallery: 'Պատկերասրահ',
+        navEstimator: 'Հաշվիչ',
+        headerBookBtn: 'Ամրագրել Հանդիպում',
+        mobileBookBtn: 'Ամրագրել Հանդիպում',
+        heroBadge: 'Անհատական Միջոցառումների Դիզայն և Պրոդաքշն',
+        heroTitle: 'Հավերժական Տոներ՝ Նրբաճաշակ Շքեղությամբ',
+        heroSubtitle: 'Առաջարկներից ու կնունքներից մինչև հարսանիքներ, հոբելյաններ և երեկոյան գալա երեկոներ՝ Atelier Vespera-ն համադրում է տարածքի ձևավորումը, ծաղկային լուծումները, լույսն ու հյուրընկալությունը։',
+        heroCtaPrimary: 'Պլանավորել Տոնը',
+        heroCtaSecondary: 'Դիտել Սլայդշոուն',
+        heroStats: [
+          { num: '180+', lbl: 'Իրականացված Տոն' },
+          { num: '5', lbl: 'Ձևաչափ' },
+          { num: '3', lbl: 'Փաթեթ' }
+        ],
+        storyTag: 'Մեր Մոտեցումը',
+        storyTitle: 'Միջավայր՝ Կերտված Հյուրերի Համար',
+        storyBody1: 'Յուրաքանչյուր տոն սկսվում է ուշադիր լսելուց։ Անկախ նրանից՝ պլանավորում եք առանձնացված առաջարկ, ընտանեկան կնունք, հարսանյաց ընդունելություն կամ երեկոյան գալա, մենք պահպանում ենք տարածքի ներդաշնակությունը, ջերմ լույսն ու հանգիստ ռիթմը։',
+        storyBody2: 'Ավելորդ ծանրաբեռնվածության փոխարեն ընդգծում ենք հիմնական շեշտադրումները, որակյալ գործվածքներն ու անհատական համակարգումը, որպեսզի Դուք ամբողջությամբ վայելեք օրը։',
+        storyBookBtn: 'Ամրագրել Խորհրդատվություն',
+        slideTag: 'Տոնական Սլայդշոու',
+        slideTitle: 'Տոնակատարության Երեք Պահ',
+        slideDesc: 'Անցեք երեք տեսարաններով՝ մոմերի լույսով ընդունելությունից մինչև առանձնացված առաջարկներ և գալա։',
+        slideDotLabels: ['Ընդունելություն', 'Առաջարկ', 'Գալա'],
+        celebTag: 'Տոների Ուղղություններ',
+        celebTitle: 'Մեր Հիմնական Ձևաչափերը',
+        celebDesc: 'Անհատական ձևավորում, ժամանակացույցի հստակ կառավարում և բարձրակարգ հյուրընկալություն՝ ընտանեկան կարևոր օրերի համար։',
+        celebrations: [
+          { id: 'weddings', title: 'Հարսանիքներ', tag: 'Ամբողջական Տոն', desc: 'Արարողության ձևավորում, սեղանների սերվիրովկա, լուսավորություն և ամբողջ օրվա համակարգում։' },
+          { id: 'proposals', title: 'Առաջարկներ', tag: 'Առանձնացված Պահ', desc: 'Նուրբ և ժամանակային առումով ճշգրիտ միջավայր՝ ծաղիկներով, մոմերով և աննկատ համակարգմամբ։' },
+          { id: 'christenings', title: 'Կնունքներ', tag: 'Ընտանեկան Խորհուրդ', desc: 'Ջերմ ու լուսավոր ձևավորում՝ օրհնության արարողության և հանգիստ ընտանեկան հյուրասիրության համար։' },
+          { id: 'anniversaries', title: 'Հոբելյաններ', tag: 'Կարևոր Տարեդարձ', desc: 'Անհատական շեշտադրումներ, տոնական սեղանի ձևավորում և հարմարավետ սպասարկում բոլոր հյուրերի համար։' },
+          { id: 'galas', title: 'Գալա Երեկոներ', tag: 'Պրոդաքշն', desc: 'Բեմի, հանգստի գոտու և ճաշկերույթի միասնական դիզայն՝ հստակ կազմակերպչական կառավարմամբ։' }
+        ],
+        pkgTag: 'Ընտրված Փաթեթներ',
+        pkgTitle: 'Պլանավորման և Պրոդաքշնի Փաթեթներ',
+        pkgSubtitle: 'Նշված սկզբնական գները մոտավոր են և կարող են փոխվել՝ կախված հյուրերի քանակից, սրահի չափսից, անհատական ծաղկային ու լուսային ձևավորումից և ժամկետներից։',
+        packages: [
+          {
+            id: 'essence',
+            name: 'Essence',
+            badge: 'Կամերային Ձևաչափ',
+            estLabel: 'Մոտավոր՝ սկսած 1,800,000 ֏ (~$4,600)',
+            baseAmd: 1800000,
+            desc: 'Հարմար է առաջարկների, կնունքների կամ փոքր հավաքույթների համար՝ միասնական ոճով և հիմնական պահերի համակարգմամբ։',
+            features: ['Կոնցեպտի և մուդբորդի մշակում', 'Հիմնական ծաղկային և մոմային ձևավորում', 'Գործընկերների ժամանակացույցի համաձայնեցում', 'Տեղում տեղադրման վերահսկում']
+          },
+          {
+            id: 'signature',
+            name: 'Signature',
+            badge: 'Առավել Պահանջված',
+            featured: true,
+            estLabel: 'Մոտավոր՝ սկսած 4,200,000 ֏ (~$10,800)',
+            baseAmd: 4200000,
+            desc: 'Հարսանիքների և հոբելյանների ամբողջական դիզայն ու կազմակերպում՝ մի քանի գոտիների ներդաշնակ ձևավորմամբ։',
+            features: ['Տարածքի և ծաղկային ամբողջական դիզայն', 'Լուսավորության և սեղանների ձևավորում', 'Ծառայությունների ընտրություն և բյուջեի վարում', 'Կազմակերպչական թիմ՝ ամբողջ օրը']
+          },
+          {
+            id: 'vespera-grand',
+            name: 'Vespera Grand',
+            badge: 'Մասշտաբային Պրոդաքշն',
+            estLabel: 'Մոտավոր՝ սկսած 8,500,000 ֏ (~$21,800)',
+            baseAmd: 8500000,
+            desc: 'Ամբողջական պրոդաքշն՝ մեծ հարսանիքների ու գալա երեկոների համար՝ անհատական կոնստրուկցիաներով և բազմօրյա լոգիստիկայով։',
+            features: ['Անհատական կոնստրուկցիաներ և բացառիկ ծաղիկներ', 'Բազմօրյա ծրագիր և հյուրերի ուղեկցում', 'Տեխնիկական լույսի և ձայնի համակարգում', 'Ավագ պրոդյուսերների ներկայություն տեղում']
+          }
+        ],
+        pkgCta: 'Ընտրել Փաթեթը',
+        galleryTag: 'Տեսողական Արխիվ',
+        galleryTitle: 'Ընտրված Տեսարաններ',
+        galleryDesc: 'Զտեք ըստ միջոցառման տեսակի և սեղմեք ցանկացած լուսանկարի վրա՝ մանրամասները դիտելու համար։',
+        galleryFilters: {
+          all: 'Բոլորը',
+          weddings: 'Հարսանիքներ',
+          proposals: 'Առաջարկներ',
+          christenings: 'Կնունքներ',
+          anniversaries: 'Հոբելյաններ',
+          galas: 'Գալա'
+        },
+        estTag: 'Բյուջեի Նախնական Հաշվիչ',
+        estTitle: 'Միջոցառման Արժեքի Հաշվիչ',
+        estDesc: 'Ընտրեք տոնի ձևաչափը, փաթեթը, հյուրերի մոտավոր քանակը և հավելյալ տարբերակները՝ նախնական միջակայքը տեսնելու համար։',
+        estDisclaimerStrong: 'Ուշադրություն.',
+        estDisclaimerText: 'Ներկայացված բոլոր թվերը նախնական կողմնորոշիչ հաշվարկներ են և կարող են փոխվել՝ կախված սրահի զննումից, սեզոնային ծաղիկների ընտրությունից, անհատական պատրաստումներից և հյուրերի վերջնական քանակից։',
+        estTypeLabel: 'Միջոցառման Տեսակ',
+        estPkgLabel: 'Ծառայության Փաթեթ',
+        estGuestsLabel: 'Հյուրերի Մոտավոր Քանակ',
+        estCurrencyLabel: 'Արժույթ',
+        estAddonsLabel: 'Հավելյալ Ձևավորում և Ծառայություններ',
+        addons: [
+          { id: 'floral', label: 'Ընդլայնված ծաղկային ձևավորում և կամար (+650,000 ֏)', amd: 650000 },
+          { id: 'lighting', label: 'Մոմերի և ճարտարապետական լուսավորություն (+480,000 ֏)', amd: 480000 },
+          { id: 'concierge', label: 'Հյուրերի ուղեկցում և նստեցման համակարգում (+350,000 ֏)', amd: 350000 },
+          { id: 'afterparty', label: 'Երեկոյան հանգստի գոտու ձևավորում (+520,000 ֏)', amd: 520000 }
+        ],
+        estSummaryTag: 'Նախնական Միջակայք',
+        estBreakdownPrefix: 'Մոտավոր արժեքի միջակայք՝',
+        estGuestsSuffix: 'հյուրի համար (ճշգրտվում է քննարկումից հետո)։',
+        estApplyBtnLabel: 'Կցել Հաշվարկը Հայտին',
+        footerTagline: 'Միջոցառումների անհատական դիզայն, սցենոգրաֆիա և պրոդաքշն՝ Հայաստանում և արտերկրում։',
+        footerContactHeading: 'Ստուդիա և Հարցումներ',
+        footerLocation: 'Սայաթ-Նովայի պող․ 28, Երևան · Նախնական գրանցմամբ',
+        footerNoticeHeading: 'Ծանուցում',
+        footerNoticeText: 'Փաթեթների գները և հաշվիչի արդյունքները նախնական են և կարող են փոխվել խորհրդատվությունից հետո։',
+        footerCopyright: '© 2026 Atelier Vespera. Բոլոր իրավունքները պաշտպանված են։',
+        celebModalTag: 'Ձևաչափի Նկարագրություն',
+        celebModalBookLabel: 'Պատվիրել Այս Ձևաչափը',
+        galleryModalBookLabel: 'Հարցում Այս Ոճի Վերաբերյալ',
+        bookingModalTag: 'Անհատական Խորհրդատվություն',
+        bookingModalTitle: 'Ամրագրել Առաջին Հանդիպումը',
+        bookNameLabel: 'Ձեր Անուն Ազգանունը',
+        bookNamePlaceholder: 'Անի Հակոբյան',
+        bookPhoneLabel: 'Հեռախոս կամ Telegram',
+        bookPhonePlaceholder: '+374 91 000 000',
+        bookDateLabel: 'Նախատեսվող Ամիս / Ամսաթիվ',
+        bookDatePlaceholder: 'Սեպտեմբեր 2027',
+        bookEventLabel: 'Միջոցառման Տեսակ',
+        bookTierLabel: 'Նախընտրելի Փաթեթ',
+        bookNotesLabel: 'Նշումներ և Հաշվարկի Տվյալներ',
+        bookNotesPlaceholder: 'Նշեք հյուրերի քանակը, սրահի գաղափարները կամ տեսլականը...',
+        bookingSubmitBtn: 'Ուղարկել Հայտը',
+        bookingConfirmedMsg: 'Շնորհակալություն։ Ձեր խորհրդատվության հայտը պատրաստված է մեր թիմի համար։'
+      },
+
+      ru: {
+        pageTitle: 'Atelier Vespera — Дизайн и Продюсирование Событий',
+        brandSub: 'Дизайн Событий · Ереван',
+        navStory: 'Подход',
+        navSlideshow: 'Слайд-шоу',
+        navCelebrations: 'События',
+        navPackages: 'Пакеты',
+        navGallery: 'Галерея',
+        navEstimator: 'Калькулятор',
+        headerBookBtn: 'Записаться на Встречу',
+        mobileBookBtn: 'Записаться на Встречу',
+        heroBadge: 'Авторская Архитектура и Продюсирование Событий',
+        heroTitle: 'Вневременные События с Тихим Благородством',
+        heroSubtitle: 'От камерных предложений руки и сердца и крестин до масштабных свадеб, юбилеев и вечерних гала-ужинов — Atelier Vespera продумывает пространство, флористику, свет и сервис.',
+        heroCtaPrimary: 'Спланировать Событие',
+        heroCtaSecondary: 'Смотреть Слайд-шоу',
+        heroStats: [
+          { num: '180+', lbl: 'Событий Проведено' },
+          { num: '5', lbl: 'Формат Событий' },
+          { num: '3', lbl: 'Уровня Продюсирования' }
+        ],
+        storyTag: 'Наш Подход',
+        storyTitle: 'Атмосфера, Созданная для Гостей',
+        storyBody1: 'Каждое событие начинается с внимательного диалога. Будь то камерное предложение на террасе, семейные крестины, свадьба или вечерний гала-приём, мы выдерживаем пропорции пространства, тёплый свет и спокойный ритм вечера.',
+        storyBody2: 'Вместо перегруженного декора мы делаем акцент на выразительных деталях, тактильных тканях и чёткой координации, чтобы вы могли быть рядом с близкими.',
+        storyBookBtn: 'Записаться на Консультацию',
+        slideTag: 'Слайд-шоу Событий',
+        slideTitle: 'Три Характерных Момента Вечера',
+        slideDesc: 'Переключайтесь между тремя сценами — от приёмов при свечах до камерных предложений и гала-ужинов.',
+        slideDotLabels: ['Приём', 'Предложение', 'Гала'],
+        celebTag: 'Направления Событий',
+        celebTitle: 'Ключевые Форматы Событий',
+        celebDesc: 'Индивидуальная сценография, продуманный тайминг и внимательный сервис для важных семейных дат.',
+        celebrations: [
+          { id: 'weddings', title: 'Свадьбы', tag: 'Полный Формат', desc: 'Оформление церемонии, сервировка столов, световая режиссура и координация всего свадебного дня.' },
+          { id: 'proposals', title: 'Предложения Руки и Сердца', tag: 'Камерный Момент', desc: 'Приватные продуманные сценарии с флористикой, свечами и деликатной координацией по времени.' },
+          { id: 'christenings', title: 'Крестины', tag: 'Семейный Праздник', desc: 'Тёплое и светлое оформление для церемонии и уютного семейного обеда или ужина.' },
+          { id: 'anniversaries', title: 'Юбилеи', tag: 'Памятная Дата', desc: 'Персональные акценты, эстетика праздничного стола и забота о гостях разных поколений.' },
+          { id: 'galas', title: 'Гала-Вечера', tag: 'Продакшн', desc: 'Единая сценография сцены, лаунж-зоны и банкетного пространства с чётким техническим контролем.' }
+        ],
+        pkgTag: 'Форматы Работы',
+        pkgTitle: 'Пакеты Планирования и Продакшна',
+        pkgSubtitle: 'Стартовые суммы являются ориентировочными оценками и могут изменяться в зависимости от числа гостей, масштаба площадки, индивидуальной флористики, света и сроков.',
+        packages: [
+          {
+            id: 'essence',
+            name: 'Essence',
+            badge: 'Камерный Формат',
+            estLabel: 'Ориентировочно от 1,800,000 ֏ (~$4,600)',
+            baseAmd: 1800000,
+            desc: 'Подходит для предложений, крестин и камерных встреч с единой концепцией и координацией ключевых моментов.',
+            features: ['Концепция и мудборд события', 'Базовая флористика и свечи', 'Согласование тайминга подрядчиков', 'Контроль монтажа на площадке']
+          },
+          {
+            id: 'signature',
+            name: 'Signature',
+            badge: 'Популярный Выбор',
+            featured: true,
+            estLabel: 'Ориентировочно от 4,200,000 ֏ (~$10,800)',
+            baseAmd: 4200000,
+            desc: 'Комплексный дизайн и организация свадеб и юбилеев с проработкой нескольких тематических зон.',
+            features: ['Полный дизайн пространства и флористики', 'Световое и столовое оформление', 'Подбор подрядчиков и контроль бюджета', 'Команда координаторов в день события']
+          },
+          {
+            id: 'vespera-grand',
+            name: 'Vespera Grand',
+            badge: 'Масштабный Продакшн',
+            estLabel: 'Ориентировочно от 8,500,000 ֏ (~$21,800)',
+            baseAmd: 8500000,
+            desc: 'Полноценное продюсирование крупных свадеб и гала-вечеров с индивидуальными конструкциями и логистикой.',
+            features: ['Индивидуальные конструкции и авторская флористика', 'Многодневный график и работа с гостями', 'Режиссура света и звука', 'Старшие продюсеры на площадке']
+          }
+        ],
+        pkgCta: 'Выбрать Пакет',
+        galleryTag: 'Визуальный Архив',
+        galleryTitle: 'Избранные Сцены',
+        galleryDesc: 'Выберите категорию события и нажмите на кадр, чтобы открыть описание.',
+        galleryFilters: {
+          all: 'Все',
+          weddings: 'Свадьбы',
+          proposals: 'Предложения',
+          christenings: 'Крестины',
+          anniversaries: 'Юбилеи',
+          galas: 'Гала'
+        },
+        estTag: 'Предварительный Расчёт',
+        estTitle: 'Калькулятор Бюджета События',
+        estDesc: 'Настройте тип события, пакет, число гостей и дополнительные опции, чтобы увидеть примерный диапазон.',
+        estDisclaimerStrong: 'Примечание:',
+        estDisclaimerText: 'Все указанные суммы являются предварительными ориентирами и могут меняться после осмотра площадки, подбора сезонной флористики, индивидуального производства и уточнения списка гостей.',
+        estTypeLabel: 'Тип События',
+        estPkgLabel: 'Пакет Услуг',
+        estGuestsLabel: 'Примерное Число Гостей',
+        estCurrencyLabel: 'Валюта',
+        estAddonsLabel: 'Дополнительные Опции',
+        addons: [
+          { id: 'floral', label: 'Расширенная флористика и арка (+650,000 ֏)', amd: 650000 },
+          { id: 'lighting', label: 'Свечи и архитектурный свет (+480,000 ֏)', amd: 480000 },
+          { id: 'concierge', label: 'Координация гостей и рассадки (+350,000 ֏)', amd: 350000 },
+          { id: 'afterparty', label: 'Оформление вечерней лаунж-зоны (+520,000 ֏)', amd: 520000 }
+        ],
+        estSummaryTag: 'Примерный Диапазон',
+        estBreakdownPrefix: 'Ориентировочный диапазон на',
+        estGuestsSuffix: 'гостей (уточняется после консультации).',
+        estApplyBtnLabel: 'Перенести Расчёт в Заявку',
+        footerTagline: 'Дизайн событий, сценография и продюсирование в Армении и за её пределами.',
+        footerContactHeading: 'Студия и Контакты',
+        footerLocation: 'пр. Саят-Новы, 28, Ереван · По предварительной записи',
+        footerNoticeHeading: 'Важная Информация',
+        footerNoticeText: 'Цены пакетов и расчёты калькулятора являются ориентировочными и могут меняться после консультации.',
+        footerCopyright: '© 2026 Atelier Vespera. Все права защищены.',
+        celebModalTag: 'Описание Формата',
+        celebModalBookLabel: 'Запросить Этот Формат',
+        galleryModalBookLabel: 'Уточнить Подобный Стиль',
+        bookingModalTag: 'Персональная Консультация',
+        bookingModalTitle: 'Записаться на Встречу',
+        bookNameLabel: 'Ваше Имя',
+        bookNamePlaceholder: 'Ани Акопян',
+        bookPhoneLabel: 'Телефон или Telegram',
+        bookPhonePlaceholder: '+374 91 000 000',
+        bookDateLabel: 'Желаемый Месяц / Дата',
+        bookDatePlaceholder: 'Сентябрь 2027',
+        bookEventLabel: 'Тип События',
+        bookTierLabel: 'Предпочтительный Пакет',
+        bookNotesLabel: 'Комментарий и Расчёт',
+        bookNotesPlaceholder: 'Укажите число гостей, идеи площадки или пожелания...',
+        bookingSubmitBtn: 'Отправить Заявку',
+        bookingConfirmedMsg: 'Спасибо. Ваша заявка на консультацию подготовлена для команды студии.'
+      }
+    };
+
+    const AMD_PER_USD = 390;
+    let currentLang = 'en';
+    let currentSlideIndex = 0;
+    let currentGalleryFilter = 'all';
+    let activeCelebId = 'weddings';
+    let activeGalleryCategory = 'weddings';
+
+    function formatCurrency(amdAmount, currency) {
+      if (currency === 'USD') {
+        const usd = Math.round(amdAmount / AMD_PER_USD);
+        return '$' + usd.toLocaleString('en-US');
+      }
+      return Math.round(amdAmount).toLocaleString('en-US') + ' ֏';
     }
-  });
-}, { threshold: 0.5 });
-stats.forEach(s => observer.observe(s));
 
-// Reveal on Scroll
-const reveals = document.querySelectorAll('.reveal');
-const revObs = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('active');
+    function drawFallbackCanvas() {
+      const canvas = document.getElementById('introFallbackCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+      const grad = ctx.createLinearGradient(0, 0, canvas.width, canvas.height);
+      grad.addColorStop(0, '#2A161A');
+      grad.addColorStop(0.55, '#6E2233');
+      grad.addColorStop(1, '#B5873F');
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      ctx.fillStyle = 'rgba(250, 247, 242, 0.92)';
+      ctx.font = '600 22px Georgia, serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('Atelier Vespera', canvas.width / 2, canvas.height / 2);
     }
-  });
-}, { threshold: 0.15 });
-reveals.forEach(r => revObs.observe(r));
 
-// Modal Functions
-function openModal(id) {
-  const modal = document.getElementById(id);
-  if (modal) {
-    modal.classList.add('on');
-    document.body.style.overflow = 'hidden';
-  }
-}
-function closeModal(id) {
-  const modal = document.getElementById(id);
-  if (modal) {
-    modal.classList.remove('on');
-    document.body.style.overflow = '';
-  }
-}
-// Close modal on outside click
-document.querySelectorAll('.modal').forEach(modal => {
-  modal.addEventListener('click', (e) => {
-    if (e.target === modal) {
-      modal.classList.remove('on');
-      document.body.style.overflow = '';
+    function setupVideoFallback() {
+      const video = document.getElementById('introVideo');
+      const canvas = document.getElementById('introFallbackCanvas');
+
+      function showCanvasFallback() {
+        drawFallbackCanvas();
+        video.classList.add('hidden');
+        canvas.classList.remove('hidden');
+      }
+
+      video.addEventListener('error', showCanvasFallback);
+
+      const playPromise = video.play();
+      if (playPromise && typeof playPromise.catch === 'function') {
+        playPromise.catch(() => {});
+      }
     }
-  });
-});
 
-// Reviews Rotation
-let currentReview = 0;
-const reviewSlides = document.querySelectorAll('.review-slide');
-const reviewDots = document.querySelectorAll('.rv .dots button');
+    function renderHeroStats(t) {
+      const wrap = document.getElementById('heroStats');
+      wrap.innerHTML = t.heroStats
+        .map(
+          (st) => `
+          <div class="stat-box">
+            <span class="stat-num">${st.num}</span>
+            <span class="stat-lbl">${st.lbl}</span>
+          </div>
+        `
+        )
+        .join('');
+    }
 
-function goToReview(n) {
-  if (reviewSlides.length === 0) return;
-  reviewSlides[currentReview].classList.remove('active');
-  reviewDots[currentReview].classList.remove('on');
-  currentReview = n;
-  reviewSlides[currentReview].classList.add('active');
-  reviewDots[currentReview].classList.add('on');
-}
+    function renderSlideshow(t) {
+      const total = SLIDESHOW_PHOTOS.length;
+      const idx = ((currentSlideIndex % total) + total) % total;
+      currentSlideIndex = idx;
+      const item = SLIDESHOW_PHOTOS[idx];
 
-// Auto-rotate reviews every 6 seconds
-setInterval(() => {
-  goToReview((currentReview + 1) % reviewSlides.length);
-}, 6000);
-</script>
+      const imgEl = document.getElementById('slideImage');
+      imgEl.onerror = () => {
+        imgEl.onerror = null;
+        imgEl.src = item.fallback;
+      };
+      imgEl.src = item.url;
+      imgEl.alt = item.titles[currentLang] || item.titles.en;
+
+      document.getElementById('slideCounter').textContent = `${idx + 1} / ${total}`;
+      document.getElementById('slideItemTitle').textContent = item.titles[currentLang] || item.titles.en;
+      document.getElementById('slideItemCaption').textContent = item.captions[currentLang] || item.captions.en;
+
+      const dotsWrap = document.getElementById('slideDots');
+      dotsWrap.innerHTML = SLIDESHOW_PHOTOS.map((_, i) => {
+        const label = (t.slideDotLabels && t.slideDotLabels[i]) || `${i + 1}`;
+        return `
+          <button
+            type="button"
+            data-slide-idx="${i}"
+            class="slide-dot-btn ${i === idx ? 'active' : ''}"
+          >${label}</button>
+        `;
+      }).join('');
+
+      dotsWrap.querySelectorAll('[data-slide-idx]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentSlideIndex = Number(btn.getAttribute('data-slide-idx'));
+          renderSlideshow(TRANSLATIONS[currentLang]);
+        });
+      });
+    }
+
+    function renderCelebrations(t) {
+      const grid = document.getElementById('celebrationsGrid');
+      grid.innerHTML = t.celebrations
+        .map(
+          (c) => `
+          <button type="button" data-celeb-id="${c.id}" class="luxury-card celeb-card">
+            <div>
+              <span class="section-tag" style="font-size:0.68rem;">${c.tag}</span>
+              <h3 class="font-display" style="margin:0.35rem 0 0;font-size:1.35rem;font-weight:600;color:var(--charcoal);line-height:1.2;overflow-wrap:break-word;">${c.title}</h3>
+              <p style="margin:0.55rem 0 0;font-size:0.8rem;line-height:1.55;color:var(--taupe);overflow-wrap:break-word;">${c.desc}</p>
+            </div>
+            <span style="font-size:0.75rem;font-weight:700;color:var(--burgundy);">→</span>
+          </button>
+        `
+        )
+        .join('');
+
+      grid.querySelectorAll('[data-celeb-id]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          openCelebModal(btn.getAttribute('data-celeb-id'));
+        });
+      });
+    }
+
+    function renderPackages(t) {
+      const grid = document.getElementById('packagesGrid');
+      grid.innerHTML = t.packages
+        .map(
+          (p) => `
+          <article class="luxury-card pkg-card ${p.featured ? 'featured' : ''}">
+            <div style="min-width:0;">
+              <span class="eyebrow-pill" style="font-size:0.65rem;">${p.badge}</span>
+              <h3 class="font-display" style="margin:0.65rem 0 0;font-size:1.65rem;font-weight:600;color:var(--charcoal);line-height:1.15;">${p.name}</h3>
+              <p style="margin:0.4rem 0 0;font-size:0.84rem;font-weight:700;color:var(--burgundy);line-height:1.4;overflow-wrap:break-word;">${p.estLabel}</p>
+              <p style="margin:0.65rem 0 0;font-size:0.8125rem;line-height:1.6;color:var(--taupe);overflow-wrap:break-word;">${p.desc}</p>
+              <ul class="pkg-feature-list">
+                ${p.features.map((f) => `<li>• ${f}</li>`).join('')}
+              </ul>
+            </div>
+            <button type="button" data-select-pkg="${p.id}" class="${p.featured ? 'btn-primary' : 'btn-secondary'}" style="width:100%;">
+              ${t.pkgCta}
+            </button>
+          </article>
+        `
+        )
+        .join('');
+
+      grid.querySelectorAll('[data-select-pkg]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const pkgId = btn.getAttribute('data-select-pkg');
+          const estPkgSelect = document.getElementById('estPackageTier');
+          if (estPkgSelect) {
+            estPkgSelect.value = pkgId;
+            recalculateEstimate();
+          }
+          openBookingModal({ tierId: pkgId });
+        });
+      });
+    }
+
+    function renderGallery(t) {
+      const filterBar = document.getElementById('galleryFilterBar');
+      const filterKeys = Object.keys(t.galleryFilters);
+      filterBar.innerHTML = filterKeys
+        .map(
+          (key) => `
+          <button
+            type="button"
+            data-filter-key="${key}"
+            class="filter-pill ${currentGalleryFilter === key ? 'active' : ''}"
+          >${t.galleryFilters[key]}</button>
+        `
+        )
+        .join('');
+
+      filterBar.querySelectorAll('[data-filter-key]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentGalleryFilter = btn.getAttribute('data-filter-key');
+          renderGallery(TRANSLATIONS[currentLang]);
+        });
+      });
+
+      const visibleItems =
+        currentGalleryFilter === 'all'
+          ? GALLERY_ITEMS
+          : GALLERY_ITEMS.filter((item) => item.category === currentGalleryFilter);
+
+      const grid = document.getElementById('galleryGrid');
+      grid.innerHTML = visibleItems
+        .map((item, idx) => {
+          const title = item.titles[currentLang] || item.titles.en;
+          const catLabel = t.galleryFilters[item.category] || item.category;
+          return `
+          <button type="button" data-gallery-idx="${idx}" class="luxury-card gallery-tile">
+            <div class="gallery-thumb">
+              <img src="${item.url}" alt="${title}" loading="lazy" />
+            </div>
+            <div style="padding:1rem;min-width:0;width:100%;">
+              <span class="section-tag" style="font-size:0.65rem;">${catLabel}</span>
+              <h3 class="font-display" style="margin:0.25rem 0 0;font-size:1.25rem;font-weight:600;color:var(--charcoal);line-height:1.2;overflow-wrap:break-word;">${title}</h3>
+            </div>
+          </button>
+        `;
+        })
+        .join('');
+
+      grid.querySelectorAll('[data-gallery-idx]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const item = visibleItems[Number(btn.getAttribute('data-gallery-idx'))];
+          if (!item) return;
+          openGalleryModal(item);
+        });
+      });
+    }
+
+    function populateEstimatorSelects(t) {
+      const prevEvent = document.getElementById('estEventType').value;
+      const prevTier = document.getElementById('estPackageTier').value;
+      const prevBookEvent = document.getElementById('bookEventType').value;
+      const prevBookTier = document.getElementById('bookTier').value;
+
+      document.getElementById('estEventType').innerHTML = t.celebrations
+        .map((c) => `<option value="${c.id}">${c.title}</option>`)
+        .join('');
+      document.getElementById('estPackageTier').innerHTML = t.packages
+        .map((p) => `<option value="${p.id}">${p.name}</option>`)
+        .join('');
+
+      document.getElementById('bookEventType').innerHTML = t.celebrations
+        .map((c) => `<option value="${c.id}">${c.title}</option>`)
+        .join('');
+      document.getElementById('bookTier').innerHTML = t.packages
+        .map((p) => `<option value="${p.id}">${p.name}</option>`)
+        .join('');
+
+      if (prevEvent) document.getElementById('estEventType').value = prevEvent;
+      if (prevTier) document.getElementById('estPackageTier').value = prevTier;
+      if (prevBookEvent) document.getElementById('bookEventType').value = prevBookEvent;
+      if (prevBookTier) document.getElementById('bookTier').value = prevBookTier;
+
+      const checkedIds = new Set(
+        Array.from(document.querySelectorAll('#estAddonsList input[type="checkbox"]:checked')).map((el) => el.value)
+      );
+
+      document.getElementById('estAddonsList').innerHTML = t.addons
+        .map(
+          (ad) => `
+          <label class="addon-chip">
+            <input type="checkbox" value="${ad.id}" data-addon-amd="${ad.amd}" ${checkedIds.has(ad.id) ? 'checked' : ''} />
+            <span>${ad.label}</span>
+          </label>
+        `
+        )
+        .join('');
+
+      document.querySelectorAll('#estAddonsList input[type="checkbox"]').forEach((chk) => {
+        chk.addEventListener('change', recalculateEstimate);
+      });
+    }
+
+    function recalculateEstimate() {
+      const t = TRANSLATIONS[currentLang];
+      const tierId = document.getElementById('estPackageTier').value || 'signature';
+      const tierObj = t.packages.find((p) => p.id === tierId) || t.packages[1];
+      const guestsRaw = Number(document.getElementById('estGuests').value) || 60;
+      const guests = Math.max(10, Math.min(600, guestsRaw));
+      const currency = document.getElementById('estCurrency').value || 'AMD';
+
+      const perGuestAmd = 12000;
+      let addonsAmd = 0;
+      document.querySelectorAll('#estAddonsList input[type="checkbox"]:checked').forEach((chk) => {
+        addonsAmd += Number(chk.getAttribute('data-addon-amd')) || 0;
+      });
+
+      const baseEstimate = tierObj.baseAmd + guests * perGuestAmd + addonsAmd;
+      const lowEstimate = Math.round(baseEstimate * 0.92);
+      const highEstimate = Math.round(baseEstimate * 1.12);
+
+      document.getElementById('estTotalDisplay').textContent =
+        `${formatCurrency(lowEstimate, currency)} – ${formatCurrency(highEstimate, currency)}`;
+      document.getElementById('estBreakdownNote').textContent =
+        `${t.estBreakdownPrefix} ${guests} ${t.estGuestsSuffix}`;
+    }
+
+    function openCelebModal(celebId) {
+      const t = TRANSLATIONS[currentLang];
+      const c = t.celebrations.find((item) => item.id === celebId) || t.celebrations[0];
+      activeCelebId = c.id;
+      document.getElementById('celebModalTag').textContent = t.celebModalTag;
+      document.getElementById('celebModalTitle').textContent = c.title;
+      document.getElementById('celebModalDesc').textContent = c.desc;
+      document.getElementById('celebModalBookLabel').textContent = t.celebModalBookLabel;
+      document.getElementById('celebModal').classList.remove('hidden');
+    }
+
+    function closeCelebModal() {
+      document.getElementById('celebModal').classList.add('hidden');
+    }
+
+    function openGalleryModal(item) {
+      const t = TRANSLATIONS[currentLang];
+      activeGalleryCategory = item.category || 'weddings';
+      document.getElementById('galleryModalCategory').textContent = t.galleryFilters[item.category] || item.category;
+      document.getElementById('galleryModalTitle').textContent = item.titles[currentLang] || item.titles.en;
+      document.getElementById('galleryModalImg').src = item.url;
+      document.getElementById('galleryModalImg').alt = item.titles[currentLang] || item.titles.en;
+      document.getElementById('galleryModalCaption').textContent = item.captions[currentLang] || item.captions.en;
+      document.getElementById('galleryModalBookLabel').textContent = t.galleryModalBookLabel;
+      document.getElementById('galleryModal').classList.remove('hidden');
+    }
+
+    function closeGalleryModal() {
+      document.getElementById('galleryModal').classList.add('hidden');
+    }
+
+    function openBookingModal(opts = {}) {
+      const t = TRANSLATIONS[currentLang];
+      document.getElementById('bookingModalTag').textContent = t.bookingModalTag;
+      document.getElementById('bookingModalTitle').textContent = t.bookingModalTitle;
+      document.getElementById('bookNameLabel').textContent = t.bookNameLabel;
+      document.getElementById('bookName').placeholder = t.bookNamePlaceholder;
+      document.getElementById('bookPhoneLabel').textContent = t.bookPhoneLabel;
+      document.getElementById('bookPhone').placeholder = t.bookPhonePlaceholder;
+      document.getElementById('bookDateLabel').textContent = t.bookDateLabel;
+      document.getElementById('bookDate').placeholder = t.bookDatePlaceholder;
+      document.getElementById('bookEventLabel').textContent = t.bookEventLabel;
+      document.getElementById('bookTierLabel').textContent = t.bookTierLabel;
+      document.getElementById('bookNotesLabel').textContent = t.bookNotesLabel;
+      document.getElementById('bookNotes').placeholder = t.bookNotesPlaceholder;
+      document.getElementById('bookingSubmitBtn').textContent = t.bookingSubmitBtn;
+      document.getElementById('bookingConfirmation').classList.add('hidden');
+
+      if (opts.eventId) {
+        document.getElementById('bookEventType').value = opts.eventId;
+      } else {
+        document.getElementById('bookEventType').value = document.getElementById('estEventType').value || 'weddings';
+      }
+
+      if (opts.tierId) {
+        document.getElementById('bookTier').value = opts.tierId;
+      } else {
+        document.getElementById('bookTier').value = document.getElementById('estPackageTier').value || 'signature';
+      }
+
+      if (typeof opts.notes === 'string') {
+        document.getElementById('bookNotes').value = opts.notes;
+      }
+
+      document.getElementById('bookingModal').classList.remove('hidden');
+    }
+
+    function closeBookingModal() {
+      document.getElementById('bookingModal').classList.add('hidden');
+    }
+
+    function applyLanguage(lang) {
+      currentLang = TRANSLATIONS[lang] ? lang : 'en';
+      const t = TRANSLATIONS[currentLang];
+      document.documentElement.lang = currentLang;
+      document.getElementById('pageTitle').textContent = t.pageTitle;
+      document.getElementById('brandSub').textContent = t.brandSub;
+
+      document.getElementById('navStory').textContent = t.navStory;
+      document.getElementById('navSlideshow').textContent = t.navSlideshow;
+      document.getElementById('navCelebrations').textContent = t.navCelebrations;
+      document.getElementById('navPackages').textContent = t.navPackages;
+      document.getElementById('navGallery').textContent = t.navGallery;
+      document.getElementById('navEstimator').textContent = t.navEstimator;
+
+      document.getElementById('mNavStory').textContent = t.navStory;
+      document.getElementById('mNavSlideshow').textContent = t.navSlideshow;
+      document.getElementById('mNavCelebrations').textContent = t.navCelebrations;
+      document.getElementById('mNavPackages').textContent = t.navPackages;
+      document.getElementById('mNavGallery').textContent = t.navGallery;
+      document.getElementById('mNavEstimator').textContent = t.navEstimator;
+
+      document.getElementById('headerBookBtn').textContent = t.headerBookBtn;
+      document.getElementById('mobileBookBtn').textContent = t.mobileBookBtn;
+
+      document.getElementById('heroBadge').textContent = t.heroBadge;
+      document.getElementById('heroTitle').textContent = t.heroTitle;
+      document.getElementById('heroSubtitle').textContent = t.heroSubtitle;
+      document.getElementById('heroCtaPrimary').textContent = t.heroCtaPrimary;
+      document.getElementById('heroCtaSecondary').textContent = t.heroCtaSecondary;
+      renderHeroStats(t);
+
+      document.getElementById('storyTag').textContent = t.storyTag;
+      document.getElementById('storyTitle').textContent = t.storyTitle;
+      document.getElementById('storyBody1').textContent = t.storyBody1;
+      document.getElementById('storyBody2').textContent = t.storyBody2;
+      document.getElementById('storyBookBtn').textContent = t.storyBookBtn;
+
+      document.getElementById('slideTag').textContent = t.slideTag;
+      document.getElementById('slideTitle').textContent = t.slideTitle;
+      document.getElementById('slideDesc').textContent = t.slideDesc;
+      renderSlideshow(t);
+
+      document.getElementById('celebTag').textContent = t.celebTag;
+      document.getElementById('celebTitle').textContent = t.celebTitle;
+      document.getElementById('celebDesc').textContent = t.celebDesc;
+      renderCelebrations(t);
+
+      document.getElementById('pkgTag').textContent = t.pkgTag;
+      document.getElementById('pkgTitle').textContent = t.pkgTitle;
+      document.getElementById('pkgSubtitle').textContent = t.pkgSubtitle;
+      renderPackages(t);
+
+      document.getElementById('galleryTag').textContent = t.galleryTag;
+      document.getElementById('galleryTitle').textContent = t.galleryTitle;
+      document.getElementById('galleryDesc').textContent = t.galleryDesc;
+      renderGallery(t);
+
+      document.getElementById('estTag').textContent = t.estTag;
+      document.getElementById('estTitle').textContent = t.estTitle;
+      document.getElementById('estDesc').textContent = t.estDesc;
+      document.getElementById('estDisclaimerStrong').textContent = t.estDisclaimerStrong;
+      document.getElementById('estDisclaimerText').textContent = t.estDisclaimerText;
+      document.getElementById('estTypeLabel').textContent = t.estTypeLabel;
+      document.getElementById('estPkgLabel').textContent = t.estPkgLabel;
+      document.getElementById('estGuestsLabel').textContent = t.estGuestsLabel;
+      document.getElementById('estCurrencyLabel').textContent = t.estCurrencyLabel;
+      document.getElementById('estAddonsLabel').textContent = t.estAddonsLabel;
+      document.getElementById('estSummaryTag').textContent = t.estSummaryTag;
+      document.getElementById('estApplyBtnLabel').textContent = t.estApplyBtnLabel;
+
+      populateEstimatorSelects(t);
+      recalculateEstimate();
+
+      document.getElementById('celebModalTag').textContent = t.celebModalTag;
+      document.getElementById('celebModalBookLabel').textContent = t.celebModalBookLabel;
+      document.getElementById('galleryModalBookLabel').textContent = t.galleryModalBookLabel;
+
+      document.getElementById('bookingModalTag').textContent = t.bookingModalTag;
+      document.getElementById('bookingModalTitle').textContent = t.bookingModalTitle;
+      document.getElementById('bookNameLabel').textContent = t.bookNameLabel;
+      document.getElementById('bookName').placeholder = t.bookNamePlaceholder;
+      document.getElementById('bookPhoneLabel').textContent = t.bookPhoneLabel;
+      document.getElementById('bookPhone').placeholder = t.bookPhonePlaceholder;
+      document.getElementById('bookDateLabel').textContent = t.bookDateLabel;
+      document.getElementById('bookDate').placeholder = t.bookDatePlaceholder;
+      document.getElementById('bookEventLabel').textContent = t.bookEventLabel;
+      document.getElementById('bookTierLabel').textContent = t.bookTierLabel;
+      document.getElementById('bookNotesLabel').textContent = t.bookNotesLabel;
+      document.getElementById('bookNotes').placeholder = t.bookNotesPlaceholder;
+      document.getElementById('bookingSubmitBtn').textContent = t.bookingSubmitBtn;
+
+      document.getElementById('footerTagline').textContent = t.footerTagline;
+      document.getElementById('footerContactHeading').textContent = t.footerContactHeading;
+      document.getElementById('footerLocation').textContent = t.footerLocation;
+      document.getElementById('footerNoticeHeading').textContent = t.footerNoticeHeading;
+      document.getElementById('footerNoticeText').textContent = t.footerNoticeText;
+      document.getElementById('footerCopyright').textContent = t.footerCopyright;
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const langSelect = document.getElementById('langSelect');
+      applyLanguage(langSelect.value);
+      setupVideoFallback();
+
+      langSelect.addEventListener('change', (e) => {
+        applyLanguage(e.target.value);
+      });
+
+      const mobileBtn = document.getElementById('mobileMenuBtn');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      mobileBtn.addEventListener('click', () => {
+        const isOpen = !mobileDrawer.classList.contains('hidden');
+        mobileDrawer.classList.toggle('hidden', isOpen);
+        mobileBtn.setAttribute('aria-expanded', String(!isOpen));
+      });
+
+      mobileDrawer.querySelectorAll('.m-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileDrawer.classList.add('hidden');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      document.getElementById('prevSlideBtn').addEventListener('click', () => {
+        currentSlideIndex -= 1;
+        renderSlideshow(TRANSLATIONS[currentLang]);
+      });
+
+      document.getElementById('nextSlideBtn').addEventListener('click', () => {
+        currentSlideIndex += 1;
+        renderSlideshow(TRANSLATIONS[currentLang]);
+      });
+
+      document.getElementById('estEventType').addEventListener('change', recalculateEstimate);
+      document.getElementById('estPackageTier').addEventListener('change', recalculateEstimate);
+      document.getElementById('estGuests').addEventListener('input', recalculateEstimate);
+      document.getElementById('estCurrency').addEventListener('change', recalculateEstimate);
+
+      document.getElementById('applyEstimateToInquiryBtn').addEventListener('click', () => {
+        const rangeText = document.getElementById('estTotalDisplay').textContent;
+        const guests = document.getElementById('estGuests').value;
+        const noteText = `${rangeText} · ${guests}`;
+        openBookingModal({
+          eventId: document.getElementById('estEventType').value,
+          tierId: document.getElementById('estPackageTier').value,
+          notes: noteText
+        });
+      });
+
+      document.querySelectorAll('[data-open-booking]').forEach((btn) => {
+        btn.addEventListener('click', () => openBookingModal());
+      });
+
+      document.getElementById('celebModalBookBtn').addEventListener('click', () => {
+        const selectedId = activeCelebId;
+        closeCelebModal();
+        openBookingModal({ eventId: selectedId });
+      });
+
+      document.getElementById('galleryModalBookBtn').addEventListener('click', () => {
+        const styleTitle = document.getElementById('galleryModalTitle').textContent;
+        const catId = activeGalleryCategory;
+        closeGalleryModal();
+        openBookingModal({ eventId: catId, notes: styleTitle });
+      });
+
+      document.getElementById('closeCelebModalBtn').addEventListener('click', closeCelebModal);
+      document.getElementById('closeGalleryModalBtn').addEventListener('click', closeGalleryModal);
+      document.getElementById('closeBookingModalBtn').addEventListener('click', closeBookingModal);
+
+      ['celebModal', 'galleryModal', 'bookingModal'].forEach((id) => {
+        document.getElementById(id).addEventListener('click', (e) => {
+          if (e.target.id === id) {
+            e.currentTarget.classList.add('hidden');
+          }
+        });
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeCelebModal();
+          closeGalleryModal();
+          closeBookingModal();
+        }
+      });
+
+      document.getElementById('bookingForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const conf = document.getElementById('bookingConfirmation');
+        conf.textContent = TRANSLATIONS[currentLang].bookingConfirmedMsg;
+        conf.classList.remove('hidden');
+      });
+    });
+  </script>
 </body>
 </html>
