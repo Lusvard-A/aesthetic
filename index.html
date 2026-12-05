@@ -341,14 +341,83 @@
       }
     }
 
-    /* 1. Intro Hero */
+    /* 1. Full-Bleed Video Banner with Overlaid Headline */
+    .video-banner {
+      position: relative;
+      width: 100%;
+      min-height: 360px;
+      height: 54vh;
+      max-height: 560px;
+      overflow: hidden;
+      background-color: var(--charcoal);
+      border-bottom: 1px solid var(--border-gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .video-banner video,
+    .video-banner canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .video-banner-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(27, 21, 20, 0.46) 0%,
+        rgba(27, 21, 20, 0.56) 55%,
+        rgba(27, 21, 20, 0.68) 100%
+      );
+      pointer-events: none;
+    }
+
+    .video-banner-overlay {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 960px;
+      padding: 2rem 1.25rem;
+      text-align: center;
+    }
+
+    .video-banner-title {
+      margin: 0;
+      font-size: 2.35rem;
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -0.015em;
+      color: #FAF7F2;
+      text-shadow: 0 4px 24px rgba(15, 10, 10, 0.52);
+      overflow-wrap: break-word;
+    }
+
+    @media (min-width: 640px) {
+      .video-banner-title {
+        font-size: 3.15rem;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .video-banner-title {
+        font-size: 3.7rem;
+      }
+    }
+
+    /* 2. Intro Hero Below Video */
     .hero-section {
-      padding: 2rem 0 3.25rem;
+      padding: 2.5rem 0 3.25rem;
     }
 
     @media (min-width: 640px) {
       .hero-section {
-        padding: 2.85rem 0 3.75rem;
+        padding: 3.25rem 0 3.85rem;
       }
     }
 
@@ -362,7 +431,7 @@
     @media (min-width: 1024px) {
       .hero-grid {
         grid-template-columns: repeat(12, minmax(0, 1fr));
-        gap: 2.25rem;
+        gap: 2.35rem;
       }
       .hero-copy {
         grid-column: span 6 / span 6;
@@ -399,9 +468,9 @@
       flex-shrink: 0;
     }
 
-    .hero-h1 {
+    .hero-h2 {
       margin: 0.9rem 0 0;
-      font-size: 2.25rem;
+      font-size: 2.15rem;
       font-weight: 600;
       line-height: 1.12;
       letter-spacing: -0.015em;
@@ -410,14 +479,14 @@
     }
 
     @media (min-width: 640px) {
-      .hero-h1 {
-        font-size: 2.85rem;
+      .hero-h2 {
+        font-size: 2.7rem;
       }
     }
 
     @media (min-width: 1024px) {
-      .hero-h1 {
-        font-size: 3.1rem;
+      .hero-h2 {
+        font-size: 2.95rem;
       }
     }
 
@@ -490,20 +559,19 @@
       position: relative;
       border-radius: 1rem;
       overflow: hidden;
-      aspect-ratio: 16 / 10;
-      background-color: var(--charcoal);
+      aspect-ratio: 4 / 3;
+      background-color: var(--silk-dark);
       border: 1px solid var(--border-gold);
     }
 
-    .hero-showcase-media video,
-    .hero-showcase-media canvas {
+    .hero-showcase-media img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
     }
 
-    /* 2. Photo + Text Editorial Spotlight */
+    /* 3. Photo + Text Editorial Spotlight */
     .spotlight-grid {
       display: grid;
       grid-template-columns: 1fr;
@@ -573,7 +641,7 @@
       max-width: 46rem;
     }
 
-    /* 3. Three-Photo Event Slideshow */
+    /* 4. Three-Photo Event Slideshow */
     .slideshow-shell {
       margin-top: 1.75rem;
       border-radius: 1.5rem;
@@ -1141,7 +1209,27 @@
   </header>
 
   <main id="top" style="flex:1;">
-    <!-- 1. INTRO HERO -->
+    <!-- 1. VIDEO BANNER WITH TEXT OVERLAY ONLY -->
+    <section class="video-banner" aria-label="Intro video">
+      <video
+        id="introVideo"
+        src="128905-742901848_medium.mp4"
+        autoplay
+        loop
+        muted
+        playsinline
+        preload="metadata"
+      ></video>
+      <canvas id="introFallbackCanvas" width="1280" height="720" class="hidden"></canvas>
+      <div class="video-banner-scrim"></div>
+      <div class="video-banner-overlay">
+        <h1 id="videoBannerTitle" class="font-display video-banner-title">
+          Timeless Celebrations Crafted with Quiet Grandeur
+        </h1>
+      </div>
+    </section>
+
+    <!-- 2. INTRO SECTION WITH PHOTO NEXT TO IT -->
     <section class="hero-section">
       <div class="container hero-grid">
         <div class="hero-copy">
@@ -1150,9 +1238,9 @@
             <span id="heroBadge">Bespoke Event Architecture &amp; Production</span>
           </span>
 
-          <h1 id="heroTitle" class="font-display hero-h1">
+          <h2 id="heroTitle" class="font-display hero-h2">
             Timeless Celebrations Crafted with Quiet Grandeur
-          </h1>
+          </h2>
 
           <p id="heroSubtitle" class="hero-sub">
             From intimate engagement proposals and christenings to grand weddings, milestone anniversaries, and executive galas, Atelier Vespera orchestrates every spatial, floral, lighting, and hospitality detail.
@@ -1173,23 +1261,18 @@
         <div class="hero-visual">
           <div class="hero-frame">
             <div class="hero-showcase-media">
-              <video
-                id="introVideo"
-                src="128905-742901848_medium.mp4"
-                autoplay
-                loop
-                muted
-                playsinline
-                preload="metadata"
-              ></video>
-              <canvas id="introFallbackCanvas" width="800" height="500" class="hidden"></canvas>
+              <img
+                src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=80"
+                onerror="this.src='https://placehold.co/960x720/FAF7F2/6E2233?text=Atelier+Vespera'"
+                alt="Candlelit luxury event reception architecture"
+              />
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 2. PHOTO + TEXT EDITORIAL SPOTLIGHT -->
+    <!-- 3. PHOTO + TEXT EDITORIAL SPOTLIGHT -->
     <section id="story-block" class="section-silk">
       <div class="container spotlight-grid">
         <div class="spotlight-photo-col">
@@ -1220,7 +1303,7 @@
       </div>
     </section>
 
-    <!-- 3. SLIDESHOW (3 MATCHING EVENT PHOTOS) -->
+    <!-- 4. SLIDESHOW (3 MATCHING EVENT PHOTOS) -->
     <section id="slideshow" class="section-white">
       <div class="container">
         <span id="slideTag" class="section-tag">Event Slideshow</span>
@@ -1987,11 +2070,6 @@
       grad.addColorStop(1, '#B5873F');
       ctx.fillStyle = grad;
       ctx.fillRect(0, 0, canvas.width, canvas.height);
-
-      ctx.fillStyle = 'rgba(250, 247, 242, 0.92)';
-      ctx.font = '600 22px Georgia, serif';
-      ctx.textAlign = 'center';
-      ctx.fillText('Atelier Vespera', canvas.width / 2, canvas.height / 2);
     }
 
     function setupVideoFallback() {
@@ -2343,6 +2421,7 @@
       document.getElementById('headerBookBtn').textContent = t.headerBookBtn;
       document.getElementById('mobileBookBtn').textContent = t.mobileBookBtn;
 
+      document.getElementById('videoBannerTitle').textContent = t.heroTitle;
       document.getElementById('heroBadge').textContent = t.heroBadge;
       document.getElementById('heroTitle').textContent = t.heroTitle;
       document.getElementById('heroSubtitle').textContent = t.heroSubtitle;
